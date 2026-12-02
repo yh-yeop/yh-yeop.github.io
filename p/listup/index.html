@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ListUp — 초대 코드로 참여하는 자가 호스팅 파일 공유 · 협업 도구</title>
-<meta name="description" content="내 PC에 서버를 열고 초대 코드로 친구를 불러 파일을 나누는 자가 호스팅 협업 도구. 고치고 싶은 파일은 변경 제안 → 검토 → 병합으로 반영합니다. Windows · Android 앱.">
+<meta name="description" content="내 PC에 서버를 열고 초대 코드로 친구를 불러 파일을 나누는 자가 호스팅 협업 도구. 고치고 싶은 파일은 변경 제안 → 검토 → 병합으로 반영합니다. 휴지통 · 큰 파일 이어 올리기 · AI(MCP) 연결. Windows · Android 앱.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="ListUp">
-<meta property="og:description" content="초대 코드로 참여하는 자가 호스팅 파일 공유 · 협업 도구. 변경 제안 · 검토 · 병합, 큰 파일 이어 올리기, 내 폴더와 비교. Windows · Android.">
+<meta property="og:description" content="초대 코드로 참여하는 자가 호스팅 파일 공유 · 협업 도구. 변경 제안 · 검토 · 병합, 휴지통, 큰 파일 이어 올리기, 내 폴더와 비교, AI(MCP) 연결. Windows · Android.">
 <meta property="og:image" content="https://yh-yeop.github.io/assets/listup/og.png">
 <meta property="og:url" content="https://yh-yeop.github.io/p/listup/">
 <meta name="twitter:card" content="summary_large_image">
@@ -60,19 +60,19 @@
       <ul class="features">
         <li>
           <h3>저장소와 초대 코드</h3>
-          <p>저장소를 만들고 초대 링크(또는 코드)를 건넵니다. 권한 · 기간 · 인원을 정할 수 있고, 옆 사람은 QR 코드를 폰 카메라로 찍으면 됩니다.</p>
+          <p>저장소를 만들고 초대 링크(또는 코드)를 건넵니다. 권한 · 기간 · 인원을 정할 수 있고, 옆 사람은 QR 코드를 폰 카메라로 찍으면 됩니다. 링크를 열면 가입 전에도 어떤 저장소인지 먼저 보이고, 계정은 이메일 없이 아이디와 비밀번호로 만듭니다.</p>
         </li>
         <li>
           <h3>변경 제안 · 리뷰 · 병합</h3>
-          <p>열람 권한만 있어도 제안을 올릴 수 있고, 저장소는 편집자가 확인해 병합하기 전까지 바뀌지 않습니다. 내 제안의 반영 · 의견은 '내 제안'에서 모아 봅니다.</p>
+          <p>열람 권한만 있어도 제안을 올릴 수 있고, 저장소는 편집자가 확인해 병합하기 전까지 바뀌지 않습니다. 내 제안의 반영 · 의견은 '내 제안'에서 모아 보고, 소유자는 멤버 화면의 '활동 기록'에서 참여 · 나감 · 권한 변경 · 초대 발급을 봅니다.</p>
         </li>
         <li>
           <h3>변경 이력 · 되돌리기</h3>
-          <p>올리고 병합할 때마다 스냅샷이 남습니다. 실수로 덮어썼으면 이력에서 이전 시점의 파일을 그대로 받거나 되돌립니다.</p>
+          <p>올리고 병합할 때마다 스냅샷이 남습니다. 실수로 덮어썼으면 이력에서 이전 시점의 파일을 그대로 받거나 되돌리고, 지운 파일은 휴지통에서 살립니다. 저장소 안에서는 파일 이름으로 하위 폴더까지 찾을 수 있습니다.</p>
         </li>
         <li>
           <h3>큰 파일 나눠 올리기 · 이어 올리기</h3>
-          <p>한 파일 2GB까지. 조각으로 나눠 올려 진행률이 보이고, 끊기면 다시 붙어 이어서 올립니다. 폴더째 올려도 구조가 남고, 폴더는 zip 하나로 받습니다.</p>
+          <p>한 파일 2GB까지(저장소 하나는 기본 10GB). 조각으로 나눠 올려 진행률이 보이고, 끊기면 5분 동안 다시 붙어 이어서 올립니다. 그래도 끊겨 있으면 받은 데까지 기억해 두었다가 20시간 안에 같은 파일을 다시 올릴 때 거기서 이어 갑니다. 화면을 옮겨도 진행 카드와 멈추기가 남고, 이름이 겹치거나 한도를 넘는 파일은 보내기 전에 알려 줍니다. 폴더째 올려도 구조가 남고, 폴더는 zip 하나로 받습니다.</p>
         </li>
         <li>
           <h3>내 폴더와 비교</h3>
@@ -80,7 +80,15 @@
         </li>
         <li>
           <h3>PC 앱에서 바로 서버 열기</h3>
-          <p>Windows 앱의 '이 PC에서 서버 열기 → 서버 켜기'면 끝. Node 설치 없이 밖에서 들어오기(Tailscale Funnel · Cloudflare 빠른 터널) · 백업 · 비밀번호 재설정까지 앱에서 합니다.</p>
+          <p>Windows 앱의 '이 PC에서 서버 열기 → 서버 켜기'면 끝. Node 설치 없이 밖에서 들어오기(Tailscale Funnel · Cloudflare 빠른 터널) · 백업 · 비밀번호 재설정까지 앱에서 합니다. 새 버전은 PC 앱이 스스로 받아 두었다가 다시 켤 때 설치합니다.</p>
+        </li>
+        <li>
+          <h3>AI에게 맡기기 (MCP)</h3>
+          <p>Claude 같은 MCP 클라이언트에 ListUp의 MCP 서버를 붙이면, AI가 저장소의 파일 · 이력 · 제안을 읽고 변경 제안과 의견을 올립니다. AI 전용 계정을 열람자로 초대해 두면 사람이 반영하기 전까지 저장소는 바뀌지 않습니다. 설정은 <a href="https://github.com/yh-yeop/ListUp#7-ai-에게-맡기기--mcp-서버">README</a>에 있습니다.</p>
+        </li>
+        <li>
+          <h3>잃어버린 기기 대비</h3>
+          <p>내 정보의 '다른 기기 모두 로그아웃'으로 이 기기만 남기고 로그인을 끊습니다. 로그아웃하면 그 기기의 토큰도 서버에서 끊깁니다.</p>
         </li>
       </ul>
       </div>
@@ -93,7 +101,7 @@
 
     <section id="get" aria-labelledby="get-h">
       <h2 id="get-h">설치</h2>
-      <p>설치 파일은 모두 GitHub의 최신 릴리즈에 있습니다. 새 버전이 나오면 앱이 알려 줍니다.</p>
+      <p>설치 파일은 모두 GitHub의 최신 릴리즈에 있습니다. 1.7.0부터는 앱 안에서 업데이트합니다 — PC 앱은 새 버전을 스스로 받아 두었다가 다시 켤 때 설치하고, 안드로이드는 알림에서 '받아서 설치'를 누르면 됩니다.</p>
       <ul class="ways">
         <li>
           <b>PC (Windows)</b>
@@ -101,11 +109,11 @@
         </li>
         <li>
           <b>Android</b>
-          <span><code>listup-&lt;버전&gt;-android.apk</code>를 폰에서 받아 설치합니다. '출처를 알 수 없는 앱' 설치를 허용해야 합니다. 서버 목록에서 서버를 추가하거나, 받은 초대 링크를 열면 됩니다.</span>
+          <span><code>listup-&lt;버전&gt;-android.apk</code>를 폰에서 받아 설치합니다. '출처를 알 수 없는 앱' 설치를 허용해야 합니다. 서버 목록에서 서버를 추가하거나, 받은 초대 링크를 열면 됩니다. 1.5.0 이상 위에는 덮어 설치됩니다(1.3.0 이하는 앱 서명 키가 달라 한 번 지우고 설치).</span>
         </li>
         <li>
           <b>서버 직접 운영</b>
-          <span>리눅스 · 맥이나 터미널이 편하면 <code>listup-&lt;버전&gt;.zip</code>을 풀고 <code>npm install</code> → <code>npm run serve -- --tunnel</code>. 자세한 설정은 <a href="https://github.com/yh-yeop/ListUp#실행하기">README '실행하기'</a>.</span>
+          <span>리눅스 · 맥이나 터미널이 편하면 <code>listup-&lt;버전&gt;.zip</code>을 풀고 <code>npm install</code> → <code>npm run serve -- --tunnel</code>. 자세한 설정은 <a href="https://github.com/yh-yeop/ListUp#실행하기">README '실행하기'</a>. AI 연결용 MCP 서버는 이 묶음에 들어 있지 않고, 저장소를 받아 씁니다.</span>
         </li>
       </ul>
       <div class="get">
@@ -121,29 +129,30 @@
         학교 데이터 분석 과제용이고, <b>처음 켤 때 동의를 물으며</b> 동의하지 않으면 아무것도 남기지 않습니다. 이름 · 파일 · 주소 같은 개인 정보는 모으지 않습니다.</p>
       </div>
       <div class="callout">
+        <p><b>배포 상태</b> — 이 기능은 현재 배포된 최신판(v1.10.0)에는 아직 들어 있지 않습니다. 다음 배포판부터 앱에 들어가며, 그 전까지는 아무 기록도 남지 않습니다.</p>
         <p><b>왜 모으나요?</b> 실행 한 번이 표의 한 줄이 되고, 모은 기록(300줄쯤)으로 어떤 기기 · 환경에서 오류가 몰리는지 묶어(군집 분석) 봅니다.</p>
         <p>기록은 서버나 다른 곳으로 저절로 보내지 않습니다. 내가 직접 내보내 건네줄 때만 밖으로 나갑니다.</p>
       </div>
 
       <div class="table-scroll">
         <table>
-          <caption>기록하는 항목 — 실행 한 번 = 한 줄, 12칸</caption>
+          <caption>기록하는 항목 — 실행 한 번 = 한 줄, 12칸 (모두 이 기기 안의 파일에만)</caption>
           <thead>
             <tr><th scope="col">칸 이름</th><th scope="col">뜻</th></tr>
           </thead>
           <tbody>
             <tr><td><code>session_id</code></td><td>이번 실행에 매긴 무작위 번호. 같은 기록이 두 번 합쳐지지 않게 할 때만 씁니다.</td></tr>
-            <tr><td><code>device_id</code></td><td>앱이 처음 켜질 때 만든 무작위 기기 번호. 하드웨어 정보와 무관합니다.</td></tr>
+            <tr><td><code>device_id</code></td><td>처음 기록할 때 만든 무작위 기기 번호. 하드웨어 정보와 무관하며, 기록을 지우면 새로 만듭니다.</td></tr>
             <tr><td><code>date</code></td><td>실행한 날짜(YYYY-MM-DD). 시각은 남기지 않습니다.</td></tr>
-            <tr><td><code>app_version</code></td><td>앱 버전(예: 1.10.0).</td></tr>
+            <tr><td><code>app_version</code></td><td>앱 버전 번호.</td></tr>
             <tr><td><code>device_class</code></td><td>기기 분류 네 가지 중 하나 — 아래 기준.</td></tr>
-            <tr><td><code>os</code></td><td>운영체제와 버전(예: Windows 11, Android 14).</td></tr>
-            <tr><td><code>avg_fps</code></td><td>화면이 1초에 평균 몇 번 그려졌는지. 잴 수 없는 환경이면 빈칸.</td></tr>
-            <tr><td><code>min_fps_1s</code></td><td>가장 버벅였던 1초 동안 그려진 횟수. 잴 수 없으면 빈칸.</td></tr>
-            <tr><td><code>max_ram_mb</code></td><td>앱이 쓴 메모리의 최댓값(MB). 잴 수 없으면 빈칸.</td></tr>
-            <tr><td><code>duration_min</code></td><td>앱을 켜 둔 시간(분).</td></tr>
-            <tr><td><code>error_count</code></td><td>그동안 난 오류의 개수. 내용은 남기지 않고 개수만.</td></tr>
-            <tr><td><code>crashed</code></td><td>앱이 비정상으로 꺼졌으면 1, 아니면 0.</td></tr>
+            <tr><td><code>os</code></td><td>운영체제 종류와 큰 버전 번호만(예: Windows 11, Android 14).</td></tr>
+            <tr><td><code>avg_fps</code></td><td>화면이 1초에 평균 몇 번 그려졌는지(1초마다 잰 값의 평균). 켠 뒤 첫 5초(로딩)와 화면이 안 보이던 시간은 뺍니다. 잴 수 없는 환경이면 빈칸.</td></tr>
+            <tr><td><code>min_fps_1s</code></td><td>가장 버벅였던 1초 동안 그려진 횟수(같은 구간 기준). 잴 수 없으면 빈칸.</td></tr>
+            <tr><td><code>max_ram_mb</code></td><td>앱이 쓴 메모리의 최댓값(MB). PC 앱은 앱의 모든 프로세스 합, 브라우저는 JS 힙만 잰 근사치입니다. 잴 수 없으면 빈칸.</td></tr>
+            <tr><td><code>duration_min</code></td><td>화면에 보이던 시간(분). 백그라운드에 둔 시간은 뺍니다.</td></tr>
+            <tr><td><code>error_count</code></td><td>그동안 난 오류의 개수(처리되지 않은 예외 + 잡힌 예외 + 에러 로그). 내용은 남기지 않고 개수만.</td></tr>
+            <tr><td><code>crashed</code></td><td>앱이 비정상으로 꺼졌으면 1, 아니면 0. 다음에 켤 때 남은 임시 기록으로 판단하며, 백그라운드로 내려간 뒤 꺼진 것은 알 수 없어 0으로 남습니다.</td></tr>
           </tbody>
         </table>
       </div>
@@ -156,7 +165,7 @@
             <li><b>PC-고사양</b> — 논리 코어 8개 이상이면서 RAM 16GB 이상. 그 밖의 PC는 <b>PC-저사양</b>.</li>
             <li><b>모바일-고급형</b> — RAM 6GB 이상이면서 코어 8개 이상. 그 밖의 폰은 <b>모바일-보급형</b>.</li>
           </ul>
-          <p>브라우저는 RAM을 최대 8GB까지만 알려 주므로, 8GB로 나오면 가장 높은 칸으로 칩니다.</p>
+          <p>브라우저는 RAM을 최대 8GB까지만 알려 주므로 8GB로 나오면 RAM 기준을 채운 것으로 보고, RAM을 아예 알려 주지 않으면 코어 수만 봅니다.</p>
         </div>
         <div class="box">
           <h3>모으지 않는 것</h3>
@@ -166,12 +175,13 @@
             <li>IP 주소</li>
             <li>입력한 내용 · 화면에 보이는 내용</li>
             <li>오류 메시지 원문</li>
-            <li>하드웨어 고유 번호 · MAC 주소</li>
+            <li>기기 모델명 · 하드웨어 고유 번호 · MAC 주소</li>
+            <li>서버 주소</li>
           </ul>
         </div>
         <div class="box">
           <h3>끄기 · 지우기</h3>
-          <p>기록은 앱 안에만 쌓이고 네트워크로 보내지 않습니다. 앱의 <b>'실행 기록'</b> 화면에서 언제든 모은 내용을 보고, <b>기록을 끄거나 전부 지울 수</b> 있습니다.</p>
+          <p>기록은 앱 안에만 쌓이고 네트워크로 보내지 않습니다. 앱의 <b>'실행 기록'</b> 화면(서버 목록 아래 · 내 정보)에서 언제든 모은 내용을 보고, <b>기록을 끄거나 전부 지울 수</b> 있습니다.</p>
         </div>
         <div class="box">
           <h3>내보내서 보내기</h3>
