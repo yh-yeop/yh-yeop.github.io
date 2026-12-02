@@ -132,12 +132,12 @@ export const PROJECTS = [
     repos: [], release: { repo: 'releases', prefix: 'Fracture', pre: true }, closed: true, page: 'p/fracture/', image: 'assets/fracture/card.webp',
     featured: {
       kicker: '공개 베타',
-      tagline: '시간을 건너뛰고, 멈추고, 되감으며 무너진 기계도시를 탐험하는 2D 메트로배니아.',
+      tagline: '시간을 건너뛰고, 멈추고, 되감으며 무너진 기계도시를 가로지르는 2D 액션 플랫포머.',
       image: 'assets/fracture/hero.webp',
     },
-    desc: '시간을 건너뛰는 대시와, 벤 적을 멈춰 발판으로 쓰는 공중 연계가 특징인 2D 플랫포머 메트로배니아.',
+    desc: '시간을 건너뛰는 대시와, 벤 적을 멈춰 발판으로 쓰는 공중 연계가 특징인 2D 액션 플랫포머.',
     points: ['프롤로그부터 엔딩까지 포함된 공개 베타', '시간 도약 · 시간 정지 베기 · 시간 앵커 · 회귀', '보스마다 다른 패턴과 공략'],
-    tags: ['Unity 6', '메트로배니아', 'Windows', '베타'],
+    tags: ['Unity 6', '액션 플랫포머', 'Windows', '베타'],
   },
   // 웹게임 3종 — 소개는 한 페이지(p/webgames/)에 묶고 카드는 각자의 절(#lantern · #orbit · #munch)로 잇는다.
   // desc · points · tags 는 각 저장소 portfolio.json 을 옮긴 것(그쪽을 고치면 여기도). data.js 에 있으면 portfolio.json 자동 카드는 생기지 않는다
