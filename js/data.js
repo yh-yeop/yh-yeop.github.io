@@ -165,10 +165,11 @@ export const PROJECTS = [
   // 개발 기획 중 — 설명 없이 이름과 표시만 둔다
   { id: 'danbi', cat: 'game', title: 'Danbi', repos: [], stage: 'planning' },
   {
-    // 2026-11-26 구현 착수 (M0 뼈대 뒤). 저장소는 아직 비공개 · 원격 없음
+    // 2026-11-26 구현 착수. 저장소는 비공개. 2026-12-02: M2 퍼즐 요소 완료 · M3 기믹 진행 중 (방 30개)
     id: 'soliquid', cat: 'game', title: 'Soliquid', repos: [], stage: 'dev',
     desc: '고체와 액체 사이를 오가며 길을 여는 2D 퍼즐 플랫포머. 고체일 때만 뛰고, 액체가 되면 틈으로 흘러 들어갑니다.',
-    tags: ['Unity 6', '퍼즐 플랫포머'],
+    points: ['고체는 뛰고, 액체는 철망 · 틈 · 배수관으로 흘러 지나감', '가시 · 압력판과 문 · 경사 · 물 · 이끼 벽 · 금 간 바닥 · 북 가죽 · 물레방아', '요소마다 소개 방 하나와 응용 방 둘, 지금 방 30개'],
+    tags: ['Unity 6', '퍼즐 플랫포머', 'Windows'],
   },
   {
     id: 'sanupcraft', cat: 'minecraft', title: '산업크래프트', icon: 'assets/icons/sanupcraft.svg',
