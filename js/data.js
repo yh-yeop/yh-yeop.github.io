@@ -165,11 +165,13 @@ export const PROJECTS = [
   // 개발 기획 중 — 설명 없이 이름과 표시만 둔다
   { id: 'danbi', cat: 'game', title: 'Danbi', repos: [], stage: 'planning' },
   {
-    // 2026-11-26 구현 착수. 저장소는 비공개. 2026-12-02: M2 퍼즐 요소 완료 · M3 기믹 진행 중 (방 30개)
-    id: 'soliquid', cat: 'game', title: 'Soliquid', repos: [], stage: 'dev',
-    desc: '고체와 액체 사이를 오가며 길을 여는 2D 퍼즐 플랫포머. 고체일 때만 뛰고, 액체가 되면 틈으로 흘러 들어갑니다.',
-    points: ['고체는 뛰고, 액체는 철망 · 틈 · 배수관으로 흘러 지나감', '가시 · 압력판과 문 · 경사 · 물 · 이끼 벽 · 금 간 바닥 · 북 가죽 · 물레방아', '요소마다 소개 방 하나와 응용 방 둘, 지금 방 30개'],
-    tags: ['Unity 6', '퍼즐 플랫포머', 'Windows'],
+    // 2026-11-26 구현 착수. 저장소는 비공개(코드 · 저장소 이름은 Soliquid 그대로, id 도 그대로 둔다).
+    // 2026-11-27 세계관을 한국 수묵 먹 세계로, 2026-11-30 표시 이름 확정 '먹: 미완의 두루마리 / Meok: The Unfinished Scroll'.
+    // 2026-12-02: M3 기믹 확장 진행 중 — 방 30개, 53방 계획. 정본은 Soliquid 저장소 docs/WORLD.md (1 · 4 · 8.3절)
+    id: 'soliquid', cat: 'game', title: '먹: 미완의 두루마리', icon: 'assets/icons/soliquid.svg', repos: [], stage: 'dev',
+    desc: '반쯤 갈린 먹 한 덩이가 빗물에 지워져 가는 미완의 산수 두루마리를 건너는 2D 퍼즐 플랫포머. (Meok: The Unfinished Scroll)',
+    points: ['굳으면 먹 — 뛰어오르고, 풀리면 먹물 — 틈 · 대나무 관으로 스밈. 먹물은 물에 닿으면 번져 사라짐', '벼루 위 0장과 사군자(매 · 난 · 국 · 죽) · 산수 장, 장마다 대표 기믹 — 획 비탈 · 물 · 대나무 관 · 북 가죽 · 물레방아 · 흙담', '기믹 확장(M3) 진행 중, 지금 방 30개 · 전체 53방 계획, Steam 출시 목표'],
+    tags: ['Unity 6', '퍼즐 플랫포머', '수묵', 'Windows'],
   },
   {
     id: 'sanupcraft', cat: 'minecraft', title: '산업크래프트', icon: 'assets/icons/sanupcraft.svg',

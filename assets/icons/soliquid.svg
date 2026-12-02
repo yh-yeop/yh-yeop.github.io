@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="먹: 미완의 두루마리">
+  <!-- 한지 바탕 위에 반쯤 갈린 각진 먹 한 덩이, 아래로 흐른 먹물 한 줄기, 붉은 낙관 하나 -->
+  <rect width="64" height="64" rx="14" fill="#efe6d2"/>
+  <path d="M8 50c10-2 22 2 34 0s12-1 14 0" fill="none" stroke="#d8cbb0" stroke-width="1.4" stroke-linecap="round"/>
+  <path d="M20 22l18-6 6 20-18 6z" fill="#17161a"/>
+  <path d="M20 22l18-6 1.6 5.4-18 6z" fill="#3a3740"/>
+  <path d="M26 42l18-6 .6 2-18 6z" fill="#0b0a0d"/>
+  <path d="M30 41c.6 3.4 2.2 5.6 1.6 8.4-.5 2.4-3.6 2.4-3.9.2-.3-2.4 1.6-4.6 2.3-8.6z" fill="#17161a" opacity=".9"/>
+  <path d="M18 51.5c3.5-1.4 8-1.6 12.5-.4" fill="none" stroke="#17161a" stroke-opacity=".25" stroke-width="2.4" stroke-linecap="round"/>
+  <rect x="44" y="44" width="10" height="10" rx="1.6" fill="#b83a2e"/>
+  <path d="M46.6 47h4.8M49 47v4.6M46.6 51.4h4.8" stroke="#f3dccf" stroke-width="1.2" stroke-linecap="round"/>
+</svg>
