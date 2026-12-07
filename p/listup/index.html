@@ -7,7 +7,7 @@
 <meta name="description" content="내 PC를 서버 삼아 초대한 사람끼리 파일을 나누는 무료 · 오픈 소스 공용 클라우드. 고치고 싶은 파일은 변경 제안으로 올리고 확인한 뒤 반영합니다. 되돌리기 · 큰 파일 이어 올리기 · 복구 코드 · AI(MCP) 연결. Windows · Android · 웹.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="ListUp — 내 PC로 여는 작은 공용 클라우드">
-<meta property="og:description" content="초대 코드 하나로 모여 파일을 나누고, 고칠 것은 변경 제안으로. 외부 서비스 · 구독 없이 내 PC 하나로. Windows · Android · 웹.">
+<meta property="og:description" content="초대 코드 하나로 모여 파일을 나누고, 고칠 것은 변경 제안으로. 클라우드 구독 없이, 파일은 내 PC에. Windows · Android · 웹.">
 <meta property="og:image" content="https://yh-yeop.github.io/assets/listup/og.png">
 <meta property="og:url" content="https://yh-yeop.github.io/p/listup/">
 <meta name="twitter:card" content="summary_large_image">
@@ -50,7 +50,7 @@
     <a class="btn" href="#start">3분 만에 시작하기</a>
     <a class="btn" href="https://github.com/yh-yeop/ListUp">소스 코드</a>
   </div>
-  <p class="hero-meta">무료 · 오픈 소스(AGPL-3.0) · 구독 · 외부 서비스 없이 내 PC 하나로 · PC 앱 · 안드로이드 앱 · 브라우저</p>
+  <p class="hero-meta">무료 · 오픈 소스(AGPL-3.0) · 구독 없이 파일은 내 PC에 · PC 앱 · 안드로이드 앱 · 브라우저</p>
 </header>
 
 <main id="main" class="wrap layout">
@@ -81,7 +81,7 @@
         </li>
         <li>
           <h3>끌어다 놓기 · 큰 파일 이어 올리기</h3>
-          <p>파일이나 폴더를 창에 놓거나 화면 캡처를 붙여넣으면 올라갑니다. 한 파일 2GB까지 조각으로 올려 진행률이 보이고, 끊기면 다시 붙어 이어 갑니다. 이름이 겹치거나 한도를 넘는 파일은 보내기 전에 알려 주고, 폴더는 zip 하나로 받습니다.</p>
+          <p>웹 · PC 앱에서는 파일이나 폴더를 창에 끌어다 놓거나, 화면 캡처를 붙여넣어(이름을 확인한 뒤) 올립니다. 한 파일 2GB까지 조각으로 올려 진행률이 보이고, 끊기면 다시 붙어 이어 갑니다. 이름이 겹치거나 한도를 넘는 파일은 보내기 전에 알려 주고, 폴더는 zip 하나로 받습니다.</p>
         </li>
         <li>
           <h3>많은 파일도 빠르게</h3>
@@ -89,11 +89,11 @@
         </li>
         <li>
           <h3>PC 앱에서 바로 서버 열기</h3>
-          <p>Windows 앱의 '이 PC에서 서버 열기 → 서버 켜기'면 끝. Node 설치 없이 밖에서 들어오는 주소(Tailscale Funnel · Cloudflare 빠른 터널) · 백업 · 비밀번호 재설정까지 앱에서 합니다. 새 버전은 앱이 알아서 받습니다.</p>
+          <p>Windows 앱의 '이 PC에서 서버 열기 → 서버 켜기'면 끝. Node 설치 없이 백업 · 비밀번호 재설정까지 앱에서 하고, 밖에서 들어오는 주소(Tailscale Funnel · Cloudflare 빠른 터널)도 앱에서 켭니다(Tailscale이나 cloudflared는 따로 설치). 새 버전은 앱이 알아서 받습니다.</p>
         </li>
         <li>
           <h3>혼자서도 해결</h3>
-          <p>미리 만들어 둔 <b>복구 코드</b>로 운영자 없이 비밀번호 · 아이디를 되찾습니다. 접속이 안 되면 '연결 문제 해결'이 원인(시간 초과 · 주소 · 버전)을 가려 확인할 것을 차례로 보여 주고, 처음 쓰는 사람을 위한 사용법 화면도 있습니다. 기기를 잃어버리면 '다른 기기 모두 로그아웃'.</p>
+          <p>미리 만들어 둔 <b>복구 코드</b>로 운영자 없이 비밀번호 · 아이디를 되찾습니다. 접속이 안 되면 '연결 문제 해결'이 원인(시간 초과 · 주소 · 버전)을 가려 확인할 것을 차례로 보여 주고, 처음 쓰는 사람을 위한 사용법 화면도 있습니다. 기기를 잃어버리면 '다른 기기 모두 로그아웃'을 누르고 비밀번호를 바꿉니다.</p>
         </li>
         <li>
           <h3>AI에게 맡기기 (MCP)</h3>
@@ -148,7 +148,7 @@
       <h2 id="start-h">3분 만에 시작하기</h2>
       <ol class="start">
         <li><b>설치</b> — 최신 릴리즈에서 PC 앱(<code>…-windows-setup.exe</code>)을 받아 설치합니다.</li>
-        <li><b>서버 켜기</b> — 서버 목록 맨 위 '이 PC에서 서버 열기 → 서버 켜기'. 처음 시작하기 체크리스트대로 밖에서 들어오는 주소를 켜고 내 계정을 만듭니다.</li>
+        <li><b>서버 켜기</b> — 서버 목록 맨 위 '이 PC에서 서버 열기' 카드의 '서버 켜기' → '관리'. 처음 시작하기 체크리스트대로 밖에서 들어오는 주소를 켜고 내 계정을 만듭니다.</li>
         <li><b>초대</b> — 새 저장소를 만들어 파일을 끌어다 놓고, '초대' 탭에서 링크나 QR을 보냅니다. 받은 사람은 PC 앱 · 안드로이드 앱 · 브라우저 중 편한 것으로 들어옵니다.</li>
       </ol>
     </section>
