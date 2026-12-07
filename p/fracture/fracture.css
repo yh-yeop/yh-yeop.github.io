@@ -75,21 +75,12 @@ button.back { border: 0; font-family: inherit; cursor: pointer; }
 .kicker { margin: 0; font-size: .875rem; font-weight: 700; color: var(--muted); letter-spacing: .04em; display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
 .badge { padding: 2px 10px; border-radius: 999px; border: 1px solid var(--pink); color: var(--pink); font-size: .75rem; letter-spacing: .02em; }
 
-/* 로고: 같은 글자를 두 겹 더 그려 균열선을 따라 어긋나게 한다 */
-.logo {
-  position: relative; display: inline-block; margin: 10px 0 6px;
-  font-family: "Chakra Petch", "Pretendard Variable", system-ui, sans-serif; font-weight: 700;
-  font-size: clamp(3rem, 11vw, 6.5rem); line-height: 1; letter-spacing: .14em; color: #f4f7ff;
+/* 로고: 게임 타이틀 화면의 글자 그림(Fracture.UI.Wordmark를 PNG로 뽑은 것) */
+.logo { margin: 6px 0 4px; line-height: 0; }
+.logo .wordmark {
+  display: block; width: clamp(260px, 44vw, 560px); height: auto; max-width: 100%;
+  filter: drop-shadow(0 6px 18px rgba(8, 11, 22, .55));
 }
-.logo::before, .logo::after { content: attr(data-text); position: absolute; inset: 0; pointer-events: none; }
-.logo::before { color: var(--cyan); clip-path: polygon(0 0, 100% 0, 100% 34%, 62% 46%, 41% 38%, 0 58%); transform: translate(-3px, -2px); opacity: .85; }
-.logo::after { color: var(--pink); clip-path: polygon(0 58%, 41% 38%, 62% 46%, 100% 34%, 100% 100%, 0 100%); transform: translate(3px, 2px); opacity: .7; mix-blend-mode: screen; }
-@media (prefers-reduced-motion: no-preference) {
-  .logo::before { animation: crack-a 6s steps(1) infinite; }
-  .logo::after { animation: crack-b 6s steps(1) infinite; }
-}
-@keyframes crack-a { 0%, 92% { transform: translate(-3px, -2px); } 93% { transform: translate(-9px, -3px); } 95% { transform: translate(2px, -1px); } 97% { transform: translate(-3px, -2px); } }
-@keyframes crack-b { 0%, 92% { transform: translate(3px, 2px); } 93% { transform: translate(8px, 4px); } 95% { transform: translate(-2px, 1px); } 97% { transform: translate(3px, 2px); } }
 
 .tagline { margin: 6px 0 0; font-size: clamp(1.25rem, 3.2vw, 1.75rem); font-weight: 700; letter-spacing: -0.01em; }
 .lede { margin: 6px 0 0; color: #c3cbe0; max-width: 34em; }
