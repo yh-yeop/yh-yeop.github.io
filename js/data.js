@@ -86,8 +86,8 @@ export const PROJECTS = [
   {
     id: 'listup', cat: 'app', title: 'ListUp', icon: 'assets/icons/listup.png',
     repos: ['ListUp'], release: { repo: 'ListUp' }, page: 'p/listup/', image: 'assets/listup/card.webp',
-    desc: '초대 코드로 다른 사람의 저장소에 참여해 파일을 공유하고, 변경 사항은 제안 · 검토를 거쳐 반영하는 공용 클라우드.',
-    points: ['파일용 제안 → 리뷰 → 병합 흐름', '한 파일 2GB까지, 끊겨도 이어 올리기·받기', '내 폴더와 비교해 빠진 파일만 주고받기'],
+    desc: '내 PC를 서버 삼아 초대한 사람끼리 파일을 나누는 작은 공용 클라우드. 고치고 싶은 파일은 변경 제안으로 올리고, 확인한 뒤에만 반영됩니다.',
+    points: ['초대 링크 · QR로 참여, 열람 · 편집 권한과 변경 제안 · 검토', '끌어다 놓기 · 2GB 이어 올리기, 지우고 옮긴 뒤 바로 되돌리기', 'PC 앱에서 서버 켜기 한 번 — 구독 · 외부 서비스 없음'],
     tags: ['TypeScript', 'Expo', 'Electron', 'Windows · Android'],
   },
   {

@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ListUp — 초대 코드로 참여하는 자가 호스팅 파일 공유 · 협업 도구</title>
-<meta name="description" content="내 PC에 서버를 열고 초대 코드로 친구를 불러 파일을 나누는 자가 호스팅 협업 도구. 고치고 싶은 파일은 변경 제안 → 검토 → 병합으로 반영합니다. 휴지통 · 큰 파일 이어 올리기 · AI(MCP) 연결. Windows · Android 앱.">
+<title>ListUp — 내 PC로 여는 작은 공용 클라우드</title>
+<meta name="description" content="내 PC를 서버 삼아 초대한 사람끼리 파일을 나누는 무료 · 오픈 소스 공용 클라우드. 고치고 싶은 파일은 변경 제안으로 올리고 확인한 뒤 반영합니다. 되돌리기 · 큰 파일 이어 올리기 · 복구 코드 · AI(MCP) 연결. Windows · Android · 웹.">
 <meta property="og:type" content="website">
-<meta property="og:title" content="ListUp">
-<meta property="og:description" content="초대 코드로 참여하는 자가 호스팅 파일 공유 · 협업 도구. 변경 제안 · 검토 · 병합, 휴지통, 큰 파일 이어 올리기, 내 폴더와 비교, AI(MCP) 연결. Windows · Android.">
+<meta property="og:title" content="ListUp — 내 PC로 여는 작은 공용 클라우드">
+<meta property="og:description" content="초대 코드 하나로 모여 파일을 나누고, 고칠 것은 변경 제안으로. 외부 서비스 · 구독 없이 내 PC 하나로. Windows · Android · 웹.">
 <meta property="og:image" content="https://yh-yeop.github.io/assets/listup/og.png">
 <meta property="og:url" content="https://yh-yeop.github.io/p/listup/">
 <meta name="twitter:card" content="summary_large_image">
@@ -39,64 +39,118 @@
     <img class="hero-ico" src="../../assets/icons/listup.png" alt="" width="64" height="64">
     <div>
       <h1>ListUp</h1>
-      <p class="tagline">초대 코드로 참여하는 자가 호스팅 파일 공유 · 협업 도구</p>
+      <p class="tagline">내 PC로 여는 작은 공용 클라우드</p>
     </div>
   </div>
-  <p class="lede">내 PC에 서버를 열고, 초대 코드 하나로 친구를 불러 파일을 나눕니다. 남의 파일을 고치고 싶으면 <b>변경 제안</b>을 올리고,
-    편집자가 확인한 뒤 반영합니다 — git의 협업 방식(제안 → 리뷰 → 병합)을 코드가 아닌 파일에 가져왔습니다.</p>
+  <p class="lede">동아리 사진, 졸업 작품 원본, 가족 앨범처럼 <b>아는 사람 몇 명과 계속 주고받는 파일</b>을 위해 만들었습니다.
+    내 PC에 서버를 켜고 초대 링크 하나로 사람을 부르면, 모두 같은 폴더를 봅니다. 남의 파일을 고치고 싶으면 <b>변경 제안</b>을 올리고,
+    편집자가 확인한 뒤에만 반영됩니다 — git의 제안 → 검토 → 병합을 명령어 없이 파일에 가져왔습니다.</p>
   <div class="cta">
-    <a class="btn primary" href="https://github.com/yh-yeop/ListUp/releases/latest">최신 릴리즈 받기 <small>Windows · Android</small></a>
+    <a class="btn primary" href="https://github.com/yh-yeop/ListUp/releases/latest">무료로 받기 <small>Windows · Android</small></a>
+    <a class="btn" href="#start">3분 만에 시작하기</a>
     <a class="btn" href="https://github.com/yh-yeop/ListUp">소스 코드</a>
   </div>
-  <p class="hero-meta">무료 · 오픈 소스(AGPL-3.0) · 외부 서비스 없이 내 서버 하나로 · PC 앱 · 안드로이드 앱 · 브라우저</p>
+  <p class="hero-meta">무료 · 오픈 소스(AGPL-3.0) · 구독 · 외부 서비스 없이 내 PC 하나로 · PC 앱 · 안드로이드 앱 · 브라우저</p>
 </header>
 
 <main id="main" class="wrap layout">
   <div class="col-main">
+
+    <figure>
+      <button class="shot" type="button" popovertarget="lb-files" aria-label="크게 보기: 저장소 파일 화면">
+        <img src="../../assets/listup/files.webp" srcset="../../assets/listup/files-t.webp 400w, ../../assets/listup/files.webp 1600w" sizes="(max-width: 920px) calc(100vw - 32px), 788px" alt="ListUp 저장소 화면. '졸업 작품' 저장소에 파일 9개 · 21MB · 멤버 2명, 파일 · 변경 제안(1) · 멤버 · 초대 · 변경 이력 탭, 파일 올리기 · 폴더 올리기 · 변경 제안 만들기 · 내 폴더와 비교 단추, 기획 · 영상 · 자막 폴더와 포스터.png · README.md" width="1600" height="1047">
+      </button>
+      <figcaption>저장소 하나 = 함께 쓰는 폴더 하나. 올리기 · 제안 · 멤버 · 초대 · 이력이 한 화면에 있습니다(저장소 · 파일 이름은 예시).</figcaption>
+    </figure>
 
     <section id="features" aria-labelledby="feat-h">
       <div data-embed>
       <h2 id="feat-h">하는 일</h2>
       <ul class="features">
         <li>
-          <h3>저장소와 초대 코드</h3>
-          <p>저장소를 만들고 초대 링크(또는 코드)를 건넵니다. 권한 · 기간 · 인원을 정할 수 있고, 옆 사람은 QR 코드를 폰 카메라로 찍으면 됩니다. 링크를 열면 가입 전에도 어떤 저장소인지 먼저 보이고, 계정은 이메일 없이 아이디와 비밀번호로 만듭니다.</p>
+          <h3>초대 링크 · QR로 참여</h3>
+          <p>저장소를 만들고 초대 링크를 건넵니다. 열람 · 편집 권한, 기간, 인원을 정할 수 있고, 옆 사람은 QR 코드를 폰 카메라로 찍으면 됩니다. 링크를 열면 가입 전에도 어떤 저장소인지 먼저 보이고, 계정은 이메일 없이 아이디와 비밀번호로 만듭니다.</p>
         </li>
         <li>
-          <h3>변경 제안 · 리뷰 · 병합</h3>
-          <p>열람 권한만 있어도 제안을 올릴 수 있고, 저장소는 편집자가 확인해 병합하기 전까지 바뀌지 않습니다. 내 제안의 반영 · 의견은 '내 제안'에서 모아 보고, 소유자는 멤버 화면의 '활동 기록'에서 참여 · 나감 · 권한 변경 · 초대 발급을 봅니다.</p>
+          <h3>변경 제안 · 검토 · 반영</h3>
+          <p>열람 권한만 있어도 "이 파일 이렇게 고쳐 주세요"를 올릴 수 있고, 저장소는 편집자가 확인해 반영하기 전까지 바뀌지 않습니다. 의견을 주고받고, 내 제안이 어떻게 됐는지는 '내 제안'에서 모아 봅니다.</p>
         </li>
         <li>
-          <h3>변경 이력 · 되돌리기</h3>
-          <p>올리고 병합할 때마다 스냅샷이 남습니다. 실수로 덮어썼으면 이력에서 이전 시점의 파일을 그대로 받거나 되돌리고, 지운 파일은 휴지통에서 살립니다. 저장소 안에서는 파일 이름으로 하위 폴더까지 찾을 수 있습니다.</p>
+          <h3>되돌리기 · 변경 이력</h3>
+          <p>지우거나 옮긴 직후에는 알림의 <b>되돌리기</b> 한 번. 올리고 반영할 때마다 스냅샷이 남아 예전 시점의 파일을 그대로 받을 수 있고, 지운 파일은 휴지통에서 살립니다. 그 사이 남이 바꾼 파일은 덮지 않습니다.</p>
         </li>
         <li>
-          <h3>큰 파일 나눠 올리기 · 이어 올리기</h3>
-          <p>한 파일 2GB까지(저장소 하나는 기본 10GB). 조각으로 나눠 올려 진행률이 보이고, 끊기면 5분 동안 다시 붙어 이어서 올립니다. 그래도 끊겨 있으면 받은 데까지 기억해 두었다가 20시간 안에 같은 파일을 다시 올릴 때 거기서 이어 갑니다. 화면을 옮겨도 진행 카드와 멈추기가 남고, 이름이 겹치거나 한도를 넘는 파일은 보내기 전에 알려 줍니다. 폴더째 올려도 구조가 남고, 폴더는 zip 하나로 받습니다.</p>
+          <h3>끌어다 놓기 · 큰 파일 이어 올리기</h3>
+          <p>파일이나 폴더를 창에 놓거나 화면 캡처를 붙여넣으면 올라갑니다. 한 파일 2GB까지 조각으로 올려 진행률이 보이고, 끊기면 다시 붙어 이어 갑니다. 이름이 겹치거나 한도를 넘는 파일은 보내기 전에 알려 주고, 폴더는 zip 하나로 받습니다.</p>
         </li>
         <li>
-          <h3>내 폴더와 비교</h3>
-          <p>기기의 폴더를 골라 저장소와 파일 이름으로 견줍니다. 저장소에만 있는 것은 골라 받고, 내 폴더에만 있는 것은 골라 올립니다. PC 폴더를 계속 맞춰 나가는 동기화 스크립트도 있습니다.</p>
+          <h3>많은 파일도 빠르게</h3>
+          <p>이름 · 크기 · 최근 순 정렬, 하위 폴더까지 이름 찾기, 여러 개 골라 받기 · 옮기기 · 지우기, 키보드 단축키(<code>/</code> <code>R</code> <code>?</code>). <b>내 폴더와 비교</b>로 빠진 파일만 골라 주고받습니다.</p>
         </li>
         <li>
           <h3>PC 앱에서 바로 서버 열기</h3>
-          <p>Windows 앱의 '이 PC에서 서버 열기 → 서버 켜기'면 끝. Node 설치 없이 밖에서 들어오기(Tailscale Funnel · Cloudflare 빠른 터널) · 백업 · 비밀번호 재설정까지 앱에서 합니다. 새 버전은 PC 앱이 스스로 받아 두었다가 다시 켤 때 설치합니다.</p>
+          <p>Windows 앱의 '이 PC에서 서버 열기 → 서버 켜기'면 끝. Node 설치 없이 밖에서 들어오는 주소(Tailscale Funnel · Cloudflare 빠른 터널) · 백업 · 비밀번호 재설정까지 앱에서 합니다. 새 버전은 앱이 알아서 받습니다.</p>
+        </li>
+        <li>
+          <h3>혼자서도 해결</h3>
+          <p>미리 만들어 둔 <b>복구 코드</b>로 운영자 없이 비밀번호 · 아이디를 되찾습니다. 접속이 안 되면 '연결 문제 해결'이 원인(시간 초과 · 주소 · 버전)을 가려 확인할 것을 차례로 보여 주고, 처음 쓰는 사람을 위한 사용법 화면도 있습니다. 기기를 잃어버리면 '다른 기기 모두 로그아웃'.</p>
         </li>
         <li>
           <h3>AI에게 맡기기 (MCP)</h3>
-          <p>Claude 같은 MCP 클라이언트에 ListUp의 MCP 서버를 붙이면, AI가 저장소의 파일 · 이력 · 제안을 읽고 변경 제안과 의견을 올립니다. AI 전용 계정을 열람자로 초대해 두면 사람이 반영하기 전까지 저장소는 바뀌지 않습니다. 설정은 <a href="https://github.com/yh-yeop/ListUp#7-ai-에게-맡기기--mcp-서버">README</a>에 있습니다.</p>
-        </li>
-        <li>
-          <h3>잃어버린 기기 대비</h3>
-          <p>내 정보의 '다른 기기 모두 로그아웃'으로 이 기기만 남기고 로그인을 끊습니다. 로그아웃하면 그 기기의 토큰도 서버에서 끊깁니다.</p>
+          <p>Claude 같은 MCP 클라이언트에 ListUp의 MCP 서버를 붙이면, AI가 저장소의 파일 · 이력 · 제안을 읽고 변경 제안과 의견을 올립니다. AI 계정을 열람자로 초대해 두면 사람이 반영하기 전까지 저장소는 바뀌지 않습니다. 설정은 <a href="https://github.com/yh-yeop/ListUp#7-ai-에게-맡기기--mcp-서버">README</a>에 있습니다.</p>
         </li>
       </ul>
       </div>
       <ul class="roles" aria-label="권한 세 단계">
         <li><b>열람</b>파일을 보고 내려받고, 변경 제안을 올립니다.</li>
-        <li><b>편집</b>파일을 직접 올리고 지우고, 남의 제안을 병합합니다.</li>
+        <li><b>편집</b>파일을 직접 올리고 지우고, 남의 제안을 반영합니다.</li>
         <li><b>소유자</b>저장소 설정과 멤버를 관리합니다.</li>
       </ul>
+    </section>
+
+    <section id="screens" aria-labelledby="screens-h">
+      <h2 id="screens-h">화면</h2>
+      <div class="pair">
+        <figure>
+          <button class="shot" type="button" popovertarget="lb-proposal" aria-label="크게 보기: 변경 제안 화면">
+            <img src="../../assets/listup/proposal-t.webp" srcset="../../assets/listup/proposal-t.webp 400w, ../../assets/listup/proposal.webp 1600w" sizes="(max-width: 600px) calc(100vw - 32px), 388px" alt="변경 제안 #1 '2화 자막 오타 수정' — 검토 중, 바뀌는 파일 자막/2화.srt(수정), 제안본 받기 · 현재본 받기, 저장소에 반영 · 제안 닫기 단추, 의견 1개" width="1600" height="1047" loading="lazy">
+          </button>
+          <figcaption>변경 제안 — 바뀌는 파일을 받아 보고, 반영하거나 의견을 남깁니다.</figcaption>
+        </figure>
+        <figure>
+          <button class="shot" type="button" popovertarget="lb-repos" aria-label="크게 보기: 내 저장소 목록">
+            <img src="../../assets/listup/repos-t.webp" srcset="../../assets/listup/repos-t.webp 400w, ../../assets/listup/repos.webp 1600w" sizes="(max-width: 600px) calc(100vw - 32px), 388px" alt="내 저장소 목록 — 회의록 · 음악 · 동아리 사진 · 졸업 작품 카드, 각 카드에 파일 수 · 용량 · 멤버 수, 졸업 작품에 '검토 대기 중인 제안 1건'" width="1600" height="1047" loading="lazy">
+          </button>
+          <figcaption>내 저장소 — 목적별로 나누고, 검토할 제안이 있으면 카드에 보입니다.</figcaption>
+        </figure>
+      </div>
+      <div class="phones">
+        <figure>
+          <button class="shot phone" type="button" popovertarget="lb-m-repos" aria-label="크게 보기: 폰 — 내 저장소">
+            <img src="../../assets/listup/mobile-repos-t.webp" srcset="../../assets/listup/mobile-repos-t.webp 260w, ../../assets/listup/mobile-repos.webp 780w" sizes="(max-width: 600px) 30vw, 250px" alt="안드로이드 화면 — 내 저장소 목록" width="780" height="1688" loading="lazy">
+          </button>
+        </figure>
+        <figure>
+          <button class="shot phone" type="button" popovertarget="lb-m-files" aria-label="크게 보기: 폰 — 파일">
+            <img src="../../assets/listup/mobile-files-t.webp" srcset="../../assets/listup/mobile-files-t.webp 260w, ../../assets/listup/mobile-files.webp 780w" sizes="(max-width: 600px) 30vw, 250px" alt="안드로이드 화면 — 졸업 작품 저장소의 파일 목록" width="780" height="1688" loading="lazy">
+          </button>
+        </figure>
+        <figure>
+          <button class="shot phone" type="button" popovertarget="lb-m-proposal" aria-label="크게 보기: 폰 — 변경 제안">
+            <img src="../../assets/listup/mobile-proposal-t.webp" srcset="../../assets/listup/mobile-proposal-t.webp 260w, ../../assets/listup/mobile-proposal.webp 780w" sizes="(max-width: 600px) 30vw, 250px" alt="안드로이드 화면 — 변경 제안 검토" width="780" height="1688" loading="lazy">
+          </button>
+        </figure>
+      </div>
+      <p class="small" style="margin-top:8px">폰 · PC 앱 · 브라우저가 같은 화면을 씁니다. 화면 속 사람 · 파일은 예시입니다.</p>
+    </section>
+
+    <section id="start" aria-labelledby="start-h">
+      <h2 id="start-h">3분 만에 시작하기</h2>
+      <ol class="start">
+        <li><b>설치</b> — 최신 릴리즈에서 PC 앱(<code>…-windows-setup.exe</code>)을 받아 설치합니다.</li>
+        <li><b>서버 켜기</b> — 서버 목록 맨 위 '이 PC에서 서버 열기 → 서버 켜기'. 처음 시작하기 체크리스트대로 밖에서 들어오는 주소를 켜고 내 계정을 만듭니다.</li>
+        <li><b>초대</b> — 새 저장소를 만들어 파일을 끌어다 놓고, '초대' 탭에서 링크나 QR을 보냅니다. 받은 사람은 PC 앱 · 안드로이드 앱 · 브라우저 중 편한 것으로 들어옵니다.</li>
+      </ol>
     </section>
 
     <section id="get" aria-labelledby="get-h">
@@ -123,17 +177,18 @@
     </section>
 
     <section id="telemetry" aria-labelledby="tel-h">
-      <div data-embed class="prose">
-      <h2 id="tel-h">실행 기록(텔레메트리) 안내</h2>
-      <p>앱을 같이 써 주는 친구들께 — 어떤 환경에서 앱이 느려지거나 오류가 나는지 알아보려고, 앱이 실행될 때마다 간단한 성능 기록을 <b>내 기기 안에만</b> 남깁니다.
-        학교 데이터 분석 과제용이고, <b>처음 켤 때 동의를 물으며</b> 동의하지 않으면 아무것도 남기지 않습니다. 이름 · 파일 · 주소 같은 개인 정보는 모으지 않습니다.</p>
+      <div class="prose">
+      <h2 id="tel-h">실행 기록(선택)</h2>
+      <p>어떤 환경에서 앱이 느려지거나 오류가 나는지 알아보려고, 앱이 실행될 때마다 간단한 성능 기록을 <b>내 기기 안에만</b> 남길 수 있습니다(1.11.0부터).
+        <b>처음 켤 때 동의를 물으며</b> 동의하지 않으면 아무것도 남기지 않습니다. 이름 · 파일 · 주소 같은 개인 정보는 모으지 않습니다.</p>
       </div>
       <div class="callout">
-        <p><b>배포 상태</b> — 이 기능은 현재 배포된 최신판(v1.10.0)에는 아직 들어 있지 않습니다. 다음 배포판부터 앱에 들어가며, 그 전까지는 아무 기록도 남지 않습니다.</p>
-        <p><b>왜 모으나요?</b> 실행 한 번이 표의 한 줄이 되고, 모은 기록(300줄쯤)으로 어떤 기기 · 환경에서 오류가 몰리는지 묶어(군집 분석) 봅니다.</p>
+        <p><b>왜 모으나요?</b> 학교 데이터 분석 과제용입니다. 실행 한 번이 표의 한 줄이 되고, 모은 기록(300줄쯤)으로 어떤 기기 · 환경에서 오류가 몰리는지 묶어(군집 분석) 봅니다.</p>
         <p>기록은 서버나 다른 곳으로 저절로 보내지 않습니다. 내가 직접 내보내 건네줄 때만 밖으로 나갑니다.</p>
       </div>
 
+      <details class="more">
+      <summary>기록하는 항목 · 끄기 · 내보내기 자세히</summary>
       <div class="table-scroll">
         <table>
           <caption>기록하는 항목 — 실행 한 번 = 한 줄, 12칸 (모두 이 기기 안의 파일에만)</caption>
@@ -194,10 +249,12 @@
           <p>받은 파일을 과제 담당에게 전해 주세요. 평범한 표(CSV)라 보내기 전에 열어 확인해도 됩니다.</p>
         </div>
       </div>
+      </details>
     </section>
 
     <section id="measured" aria-labelledby="measured-h">
-      <h2 id="measured-h">실측 샘플</h2>
+      <details class="more">
+      <summary><h2 id="measured-h">실행 기록 실측 샘플</h2></summary>
             <!-- MEASURED:START -->
       <p>2026-11-17, 개발용 리눅스 컨테이너(논리 코어 4개 · RAM 16GB → <code>PC-저사양</code>)에서 <strong>실제 PC 앱(Electron)</strong>과
         <strong>브라우저(Chromium)</strong>를 각각 실행해 모은 기록입니다. 친구 기기 데이터가 아니라 수집 기능이 제대로 도는지 보는 시험 데이터이고,
@@ -234,6 +291,7 @@
         원본: <a href="sample-telemetry.csv" download>sample-telemetry.csv</a> · <a href="sample-telemetry-errors.csv" download>sample-telemetry-errors.csv</a>
         (<code>scripts/merge_telemetry.py</code> 로 합친 결과)</p>
       <!-- MEASURED:END -->
+      </details>
     </section>
   </div>
 
@@ -262,6 +320,31 @@
     </div>
   </aside>
 </main>
+
+<div class="lb" popover id="lb-files">
+  <img src="../../assets/listup/files.webp" alt="저장소 파일 화면" width="1600" height="1047" loading="lazy">
+  <button class="lb-close" type="button" popovertarget="lb-files" popovertargetaction="hide" aria-label="닫기"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+</div>
+<div class="lb" popover id="lb-proposal">
+  <img src="../../assets/listup/proposal.webp" alt="변경 제안 화면" width="1600" height="1047" loading="lazy">
+  <button class="lb-close" type="button" popovertarget="lb-proposal" popovertargetaction="hide" aria-label="닫기"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+</div>
+<div class="lb" popover id="lb-repos">
+  <img src="../../assets/listup/repos.webp" alt="내 저장소 목록" width="1600" height="1047" loading="lazy">
+  <button class="lb-close" type="button" popovertarget="lb-repos" popovertargetaction="hide" aria-label="닫기"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+</div>
+<div class="lb narrow" popover id="lb-m-repos">
+  <img src="../../assets/listup/mobile-repos.webp" alt="폰 — 내 저장소" width="780" height="1688" loading="lazy">
+  <button class="lb-close" type="button" popovertarget="lb-m-repos" popovertargetaction="hide" aria-label="닫기"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+</div>
+<div class="lb narrow" popover id="lb-m-files">
+  <img src="../../assets/listup/mobile-files.webp" alt="폰 — 파일" width="780" height="1688" loading="lazy">
+  <button class="lb-close" type="button" popovertarget="lb-m-files" popovertargetaction="hide" aria-label="닫기"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+</div>
+<div class="lb narrow" popover id="lb-m-proposal">
+  <img src="../../assets/listup/mobile-proposal.webp" alt="폰 — 변경 제안" width="780" height="1688" loading="lazy">
+  <button class="lb-close" type="button" popovertarget="lb-m-proposal" popovertargetaction="hide" aria-label="닫기"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+</div>
 
 <footer class="wrap foot">
   <p>ListUp © yh-yeop · <a href="https://github.com/yh-yeop/ListUp/blob/main/LICENSE">AGPL-3.0</a> 라이선스로 공개된 자유 소프트웨어입니다.
