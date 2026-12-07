@@ -62,7 +62,7 @@ button.back { border: 0; font-family: inherit; cursor: pointer; }
 
 .hero {
   position: relative; min-height: min(640px, 92vh); display: flex; align-items: flex-end;
-  background: #2a0a0f url("../../assets/fracture/hero.webp") 65% center / cover no-repeat;
+  background: #2a0a0f url("../../assets/fracture/hero-poster.webp") 65% center / cover no-repeat;
   border-bottom: 1px solid var(--line);
 }
 .hero::before {

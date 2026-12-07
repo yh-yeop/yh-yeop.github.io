@@ -129,11 +129,11 @@ export const PROJECTS = [
   },
   {
     id: 'fracture', cat: 'game', title: 'Fracture', icon: 'assets/icons/fracture.png',
-    repos: [], release: { repo: 'releases', prefix: 'Fracture', pre: true }, closed: true, page: 'p/fracture/', image: 'assets/fracture/card.webp',
+    repos: [], release: { repo: 'releases', prefix: 'Fracture', pre: true }, closed: true, page: 'p/fracture/', image: 'assets/fracture/card-poster.webp',
     featured: {
       kicker: '공개 베타',
       tagline: '시간을 건너뛰고, 멈추고, 되감으며 무너진 기계도시를 가로지르는 2D 액션 플랫포머.',
-      image: 'assets/fracture/hero.webp',
+      image: 'assets/fracture/hero-poster.webp',
     },
     desc: '시간을 건너뛰는 대시와, 벤 적을 멈춰 발판으로 쓰는 공중 연계가 특징인 2D 액션 플랫포머.',
     points: ['프롤로그부터 엔딩까지 포함된 공개 베타', '시간 도약 · 시간 정지 베기 · 시간 앵커 · 회귀', '보스마다 다른 패턴과 공략'],
