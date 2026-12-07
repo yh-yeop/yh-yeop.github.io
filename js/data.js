@@ -85,10 +85,10 @@ export const PROJECTS = [
   },
   {
     id: 'listup', cat: 'app', title: 'ListUp', icon: 'assets/icons/listup.png',
-    repos: ['ListUp'], release: { repo: 'ListUp' }, page: 'p/listup/', image: 'assets/listup/card.webp',
+    repos: ['ListUp'], release: { repo: 'ListUp' }, live: `${PAGES}/ListUp/`, page: 'p/listup/', image: 'assets/listup/card.webp',
     desc: '내 PC를 서버 삼아 초대한 사람끼리 파일을 나누는 작은 공용 클라우드. 고치고 싶은 파일은 변경 제안으로 올리고, 확인한 뒤에만 반영됩니다.',
     points: ['초대 링크 · QR로 참여, 열람 · 편집 권한과 변경 제안 · 검토', '끌어다 놓기 · 2GB 이어 올리기, 지우고 옮긴 뒤 바로 되돌리기', 'PC 앱에서 서버 켜기 한 번 — 구독 없이 파일은 내 PC에'],
-    tags: ['TypeScript', 'Expo', 'Electron', 'Windows · Android'],
+    tags: ['TypeScript', 'Expo', 'Electron', 'Windows · Android · 웹'],
   },
   {
     id: 'ytdl', cat: 'app', title: 'YTDL', icon: 'assets/icons/ytdl.png',
