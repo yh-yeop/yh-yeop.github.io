@@ -112,7 +112,7 @@ export const PROJECTS = [
     tags: ['React', 'TypeScript', 'Tauri', 'Windows · Android'],
   },
   {
-    // releases apps.json 의 site: 'mcserver'. 소개는 친구용 '모드팩 업데이트'와 한 페이지(p/mcserver/)에 같이 둔다
+    // releases apps.json 의 site: 'mcserver'. 소개는 플레이어용 '모드팩 업데이트'와 한 페이지(p/mcserver/)에 같이 둔다
     id: 'mcserver', cat: 'minecraft', title: '마인크래프트 서버 관리', icon: 'assets/icons/mcserver.png',
     repos: [], release: { repo: 'releases', prefix: 'MCServerManager' }, closed: true, page: 'p/mcserver/', image: 'assets/mcserver/card.webp',
     desc: '한 PC에서 도는 마인크래프트 Fabric 서버 여러 개와 도메인 중계(mc-router)를 한 창에서 관리하는 Windows 프로그램.',
@@ -177,7 +177,7 @@ export const PROJECTS = [
     id: 'sanupcraft', cat: 'minecraft', title: '산업크래프트', icon: 'assets/icons/sanupcraft.svg',
     // 2026-11-09부터 소스 비공개: 받을 파일은 releases 저장소의 Sanupcraft-v 릴리스
     repos: [], release: { repo: 'releases', prefix: 'Sanupcraft', pre: true }, closed: true, page: 'p/sanupcraft/', image: 'assets/sanupcraft/card.webp', stage: 'beta',
-    desc: '보스를 잡아 공장을 열고, 공장으로 모험대를 무장시키는 자작 마인크래프트 모드팩. 친구 최대 10명이 함께 합니다.',
+    desc: '보스를 잡아 공장을 열고, 공장으로 모험대를 무장시키는 마인크래프트 모드팩. 최대 10명이 함께 합니다.',
     points: ['보스 전리품이 다음 기계를 여는 공장 · 모험 순환', '증기 동력 · 광맥 채광 · 장비 모듈, 네더 · 엔드와 이어진 진행', '인원수만큼 강해지고 2페이즈가 있는 보스, 쓰러지면 동료가 일으키는 협동'],
     tags: ['Java', 'Fabric', 'Minecraft 26.3', '멀티플레이'],
   },
@@ -197,12 +197,12 @@ export const PROJECTS = [
     tags: ['Java', 'Fabric', 'Minecraft 26.3', '싱글 · 멀티'],
   },
   {
-    // 친구 서버 전용: 소스 · 릴리스 비공개라 저장소 없이 소개 페이지만 둔다 (GitHub API 호출 없음)
+    // 서버 전용: 소스 · 릴리스 비공개라 저장소 없이 소개 페이지만 둔다 (GitHub API 호출 없음)
     id: 'talicraft', cat: 'minecraft', title: '탈리크래프트', icon: 'assets/icons/talicraft.svg',
     repos: [], release: { repo: 'releases', prefix: 'Talicraft', pre: true }, closed: true, page: 'p/talicraft/', image: 'assets/talicraft/card.webp', stage: 'beta',
-    desc: '26SMP 데이터팩 \'무한 시리즈\'에서 출발한, 두 친구용 마인크래프트 야생 모드. 바닐라 재료를 크게 모으면 죽어도 잃지 않는 편의를 줍니다.',
+    desc: '부적을 모으고 합치는 마인크래프트 야생 모드. 바닐라 재료를 크게 모으면 죽어도 잃지 않는 편의를 줍니다.',
     points: ['재료 → 조각 → 부적, 세트 효과와 만물의 부적 합성', 'II단 생존 부적과 전투 부적, 무한 겉날개 · 도구, 보스 장비 6종', '겉날개 칸(갑옷과 날개 같이), /inf 메뉴, 사망 보험'],
-    tags: ['Java', 'Fabric', 'Minecraft 26.3', '2인 서버'],
+    tags: ['Java', 'Fabric', 'Minecraft 26.3', '멀티플레이'],
   },
   {
     id: 'duet', cat: 'game', title: 'Duet 모작', icon: 'assets/icons/duet.jpg',
