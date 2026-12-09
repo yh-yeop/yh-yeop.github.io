@@ -105,6 +105,13 @@ export const PROJECTS = [
     tags: ['Python', 'pywebview', 'Windows · Android'],
   },
   {
+    id: 'scribddl', cat: 'app', title: 'ScribdDL', icon: 'assets/icons/scribddl.png',
+    repos: [], release: { repo: 'releases', prefix: 'ScribdDL', extra: ['ScribdDL-Android'], pre: true }, closed: true,
+    desc: 'Scribd 문서를 화면에 보이는 그대로 PDF로 저장하는 도구. Windows와 Android에서 쓴다.',
+    points: ['문서 주소를 붙여 넣고 한 번에 PDF로 저장', '표시되는 페이지만 저장 — 잠긴 페이지는 건너뜀', '로그인은 창에서 직접, 세션만 기억'],
+    tags: ['Python', 'Kotlin', 'Windows · Android', '베타'],
+  },
+  {
     id: 'tododoo', cat: 'app', title: 'Tododoo', icon: 'assets/icons/tododoo.svg',
     repos: [], release: { repo: 'releases', prefix: 'Tododoo' }, closed: true,
     desc: '로컬 우선 할 일 정리 앱. 데이터는 기기에 저장되고, 로그인하면 기기 간 동기화됩니다.',
