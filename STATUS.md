@@ -1,5 +1,6 @@
 # STATUS — yh-yeop.github.io
 
+- 2026-12-09: ScribdDL 카드 추가(사용자 요청, ScribdDL 세션) — releases 의 `ScribdDL` · `ScribdDL-Android` 가 자동 카드 두 장으로 나뉘던 것을 `js/data.js` 의 `scribddl` 항목(`release.extra`, `pre: true`)으로 한 카드에 합침. 아이콘 `assets/icons/scribddl.png`. 공개 사이트에서 카드 1장 · 받기 단추 2개 확인. 서브페이지는 없음.
 - 2026-12-07: ListUp 소개 다듬기(v1.11.0 배포 맞춰, 외부 소개 사이트 등록 대비) — `p/listup/` 제목 · 첫 화면 · 화면 갤러리(라이트박스) · 3분 만에 시작하기 · 기능 8가지 · 실행 기록은 펼쳐 보기로, 문의 메일 yhyeopnx@gmail.com, 새 og · card, `js/data.js` 문구. 배포 확인함.
 - [PC 전달] 2026-11-26: Fracture 소개 화면 교체 — 게임에서 F3 창을 연 채 F12로 장면 몇 장 찍어 두기(`%USERPROFILE%\AppData\LocalLow\Fracture\Fracture\Screenshots`). 찍어 두면 `Fracture/tools/site_shots.py`로 변환해 `p/fracture/`에 반영.
 - Fracture 세션 요청: 2026-12-02 Fracture 소개 페이지의 캡처만 새 게임 화면으로 교체(사용자 승인) — 갤러리 9장 · hero · og · card, `p/fracture/page.js`의 SHOTS 설명. 글(data.js · 본문 · 조작 표)은 그대로이며 다음 베타 배포 때 `Fracture/docs/SITE_UPDATE.md`대로. 지금 그림은 1280×720 원본을 키운 것이라 1080p로 다시 찍으면 같은 이름으로 덮어씀. 로컬 커밋만, 푸시는 사용자 확인 뒤. 같은 날 스토리 정본 변경(사용자: 시간 붕괴는 실수가 아니라 회귀를 일으키기 위한 계획의 첫 수)에 따라 `p/fracture/index.html`의 한 줄 문구를 "시간을 부숴 버렸다."로, 설명 메타를 "부서진 시간 속을 나아가는 여정."으로, 이야기 문단의 "폭주" 문장을 고침.
