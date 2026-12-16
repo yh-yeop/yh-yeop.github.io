@@ -123,6 +123,11 @@ h2 small { font-weight: 500; color: var(--muted); font-size: .875rem; margin-lef
 .pull { margin-top: 1.4em !important; color: #fff !important; font-weight: 600; }
 
 /* features */
+.devshots { list-style: none; margin: 4px 0 10px; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
+.devshots li { min-width: 0; }
+.devshots img { display: block; width: 100%; height: auto; border-radius: 8px; border: 1px solid var(--line); }
+.devshots span { display: block; margin-top: 6px; font-size: .8125rem; color: var(--muted); }
+@media (max-width: 640px) { .devshots { grid-template-columns: 1fr; } }
 .features { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 28px; }
 .features li { padding: 14px 0; border-top: 1px solid var(--line); }
 .features h3 { margin: 0 0 4px; font-size: 1.0625rem; }
