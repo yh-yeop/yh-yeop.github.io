@@ -136,15 +136,15 @@ export const PROJECTS = [
   },
   {
     id: 'fracture', cat: 'game', title: 'Fracture', icon: 'assets/icons/fracture.png',
-    repos: [], release: { repo: 'releases', prefix: 'Fracture', pre: true }, closed: true, page: 'p/fracture/', image: 'assets/fracture/card-poster.webp',
+    repos: [], release: { repo: 'releases', prefix: 'Fracture', pre: true }, closed: true, page: 'p/fracture/', image: 'assets/fracture/card-cut.webp',
     featured: {
-      kicker: '공개 베타',
-      tagline: '시간을 건너뛰고, 멈추고, 되감으며 무너진 기계도시를 가로지르는 2D 액션 플랫포머.',
-      image: 'assets/fracture/hero-poster.webp',
+      kicker: '개발 중 · 트레일러 공개',
+      tagline: '먼저 베어 두고, 뚫고 지나가 끝낸다. 무너진 기계도시를 가로지르는 2D 액션.',
+      image: 'assets/fracture/hero-cut.webp',
     },
-    desc: '시간을 건너뛰는 대시와, 벤 적을 멈춰 발판으로 쓰는 공중 연계가 특징인 2D 액션 플랫포머.',
-    points: ['프롤로그부터 엔딩까지 포함된 공개 베타', '시간 도약 · 시간 정지 베기 · 시간 앵커 · 회귀', '보스마다 다른 패턴과 공략'],
-    tags: ['Unity 6', '액션 플랫포머', 'Windows', '베타'],
+    desc: '벤 적은 그 자리에 묶이고, 대시로 뚫고 지나가야 끝나는 2D 액션. 마지막 하나를 뚫는 순간 모두 함께 쓰러진다.',
+    points: ['트레일러 공개, 완성 목표 2027년', '전투를 처음부터 다시 만드는 중: 벤다 → 뚫는다 → 한꺼번에 쓰러진다', '프롤로그부터 엔딩까지 들어 있는 이전 베타는 지금 받을 수 있음'],
+    tags: ['Unity 6', '2D 액션', 'Windows', '개발 중'],
   },
   // 웹게임 3종 — 소개는 한 페이지(p/webgames/)에 묶고 카드는 각자의 절(#lantern · #orbit · #munch)로 잇는다.
   // desc · points · tags 는 각 저장소 portfolio.json 을 옮긴 것(그쪽을 고치면 여기도). data.js 에 있으면 portfolio.json 자동 카드는 생기지 않는다
