@@ -139,11 +139,11 @@ export const PROJECTS = [
     repos: [], release: { repo: 'releases', prefix: 'Fracture', pre: true }, closed: true, page: 'p/fracture/', image: 'assets/fracture/card-cut.webp',
     featured: {
       kicker: '개발 중 · 트레일러 공개',
-      tagline: '먼저 베어 두고, 뚫고 지나가 끝낸다. 무너진 기계도시를 가로지르는 2D 액션.',
+      tagline: '적을 베어서 묶고, 대시로 뚫고 지나가 쓰러뜨리는 2D 액션 게임입니다.',
       image: 'assets/fracture/hero-cut.webp',
     },
-    desc: '벤 적은 그 자리에 묶이고, 대시로 뚫고 지나가야 끝나는 2D 액션. 마지막 하나를 뚫는 순간 모두 함께 쓰러진다.',
-    points: ['트레일러 공개, 완성 목표 2027년', '전투를 처음부터 다시 만드는 중: 벤다 → 뚫는다 → 한꺼번에 쓰러진다', '프롤로그부터 엔딩까지 들어 있는 이전 베타는 지금 받을 수 있음'],
+    desc: '적을 베면 그 자리에 묶이고, 묶인 적을 대시로 뚫고 지나가면 쓰러지는 2D 액션 게임.',
+    points: ['트레일러 공개, 2027년 완성 목표', '지금은 전투를 새로 만드는 중', '처음부터 엔딩까지 되는 예전 베타는 지금 받을 수 있음'],
     tags: ['Unity 6', '2D 액션', 'Windows', '개발 중'],
   },
   // 웹게임 3종 — 소개는 한 페이지(p/webgames/)에 묶고 카드는 각자의 절(#lantern · #orbit · #munch)로 잇는다.
