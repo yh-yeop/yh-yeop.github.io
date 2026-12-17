@@ -120,3 +120,12 @@ $('#sha-copy').addEventListener('click', async e => {
   }
   setTimeout(() => { e.target.textContent = '복사'; }, 1600);
 });
+
+// 트레일러 보기: 영상으로 내려가서 바로 재생한다(누른 것이 곧 재생 허락).
+document.getElementById('play-trailer')?.addEventListener('click', e => {
+  const v = document.getElementById('trailer-video');
+  if (!v) return;
+  e.preventDefault();
+  v.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'center' });
+  v.play().catch(() => {});
+});

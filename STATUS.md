@@ -20,3 +20,4 @@
 - 2026-11-16: 메소노믹스(옛 '메소 계산기') 소개 리뉴얼 — `js/data.js` meso 항목 제목 · 소개 갱신, `page: 'p/meso/'` 서브페이지(휴대폰 화면 4장 · 기능 · 웹/설치판 받기 · 비공식 팬 도구 고지), `release: { repo: 'releases', prefix: 'MesoCalc' }`로 설치 파일 연결(전에는 data.js가 MesoCalc를 몰라 index.json 자동 카드 `r-meso`가 중복으로 떴음), 아이콘을 앱 icon.svg와 맞춤. 다음: 푸시 뒤 실제 사이트에서 대표 이미지(`assets/meso/og.jpg`) · 받기 버튼 버전 표시 확인. releases 저장소 `apps.json`의 MesoCalc `name`이 아직 '메소 계산기'(그쪽 저장소에서 고칠 일).
 - 2026-11-16: 메소노믹스 저장소 이름 변경(meso_calcul → mesonomics)에 맞춰 `meso_calcul/` 넘김 폴더 추가, `js/data.js` · `p/meso/` 주소를 /mesonomics/ 로.
 - 2026-12-17: Fracture 소개 페이지 문장 손질 — 개발 소식의 "빚진 베기 / 갚는다"를 보통 말(먼저 베어 두고, 뚫고 지나가 끝낸다)로, 번역투 문장 셋 고침(사용자 지적). 화면 사진 · 특징 절은 그대로.
+- 2026-12-17: Fracture 소개 페이지 리뉴얼 + 트레일러 게시(사용자 지시) — 맨 위를 새 전투 화면으로, 트레일러 영상(`assets/fracture/trailer.mp4` 10MB · 휴대폰 폭은 `trailer-720.mp4` 4MB), '새 전투' 세 단계, 그 아래에 '지금 받을 수 있는 것: 공개 베타'로 선을 그어 이전 화면 · 특징 · 조작을 모음. `js/data.js`의 카드 그림 · 소개는 손대지 않음(담당 밖).
