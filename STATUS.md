@@ -1,5 +1,7 @@
 # STATUS — yh-yeop.github.io
 
+- 2026-12-22: 데스크톱 런처 'yeop 광장'을 새 저장소 `C:\App\yeop-hub`(Tauri)로 만듦 — 이 사이트의 `js/data.js` 와 `releases/index.json` 을 실행 때 그대로 읽는다. 그래서 **data.js 는 다른 모듈을 import 하지 않게 유지**하고, `PROJECTS` 필드(release · live · page · image · featured · stage) 형식을 바꾸면 yeop-hub 의 `ui/app.js` `build()` 도 맞출 것. 사이트 파일은 바꾸지 않음.
+
 - 2026-12-09: ScribdDL 카드 추가(사용자 요청, ScribdDL 세션) — releases 의 `ScribdDL` · `ScribdDL-Android` 가 자동 카드 두 장으로 나뉘던 것을 `js/data.js` 의 `scribddl` 항목(`release.extra`, `pre: true`)으로 한 카드에 합침. 아이콘 `assets/icons/scribddl.png`. 공개 사이트에서 카드 1장 · 받기 단추 2개 확인. 서브페이지는 없음.
 - 2026-12-07: ListUp 소개 다듬기(v1.11.0 배포 맞춰, 외부 소개 사이트 등록 대비) — `p/listup/` 제목 · 첫 화면 · 화면 갤러리(라이트박스) · 3분 만에 시작하기 · 기능 8가지 · 실행 기록은 펼쳐 보기로, 문의 메일 yhyeopnx@gmail.com, 새 og · card, `js/data.js` 문구. 배포 확인함.
 - [PC 전달] 2026-11-26: Fracture 소개 화면 교체 — 게임에서 F3 창을 연 채 F12로 장면 몇 장 찍어 두기(`%USERPROFILE%\AppData\LocalLow\Fracture\Fracture\Screenshots`). 찍어 두면 `Fracture/tools/site_shots.py`로 변환해 `p/fracture/`에 반영.
