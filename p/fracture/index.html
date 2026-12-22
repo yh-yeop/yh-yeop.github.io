@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Fracture · 2D 액션</title>
-<meta name="description" content="적을 베어서 묶고 대시로 뚫는 2D 액션 게임입니다. 트레일러를 공개했고 2027년 완성이 목표입니다. Windows용 베타는 무료로 받을 수 있습니다.">
+<title>Fracture · 2D 액션 플랫포머</title>
+<meta name="description" content="적을 베어서 묶고 2초 안에 대시로 뚫는 2D 액션 플랫포머입니다. 트레일러를 공개했고 2027년 완성이 목표입니다.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Fracture · 트레일러 공개">
-<meta property="og:description" content="적을 베어서 묶고 대시로 뚫는 2D 액션 게임입니다. 2027년 완성이 목표입니다.">
+<meta property="og:description" content="적을 베어서 묶고 2초 안에 대시로 뚫는 2D 액션 플랫포머입니다. 2027년 완성이 목표입니다.">
 <meta property="og:image" content="https://yh-yeop.github.io/assets/fracture/og-cut.jpg">
 <meta property="og:url" content="https://yh-yeop.github.io/p/fracture/">
 <meta name="twitter:card" content="summary_large_image">
@@ -16,9 +16,9 @@
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <link rel="preload" as="image" href="../../assets/fracture/hero-cut.webp">
-<link rel="stylesheet" href="fracture.css?v=5">
+<link rel="stylesheet" href="fracture.css?v=6">
 <script src="../../share.js" defer></script>
-<script type="module" src="page.js?v=5"></script>
+<script type="module" src="page.js?v=6"></script>
 </head>
 <body>
 <a class="skip" href="#main">본문으로 건너뛰기</a>
@@ -36,21 +36,19 @@
 
 <header class="hero">
   <div class="wrap hero-inner">
-    <p class="kicker">2D 액션 <span class="badge">개발 중 · 2027</span></p>
+    <p class="kicker">2D 액션 플랫포머 <span class="badge">개발 중 · 2027</span></p>
     <h1 class="logo"><img class="wordmark" src="../../assets/fracture/wordmark.webp" alt="FRACTURE" width="1200" height="344" decoding="async"></h1>
-    <p class="tagline">베어서 묶고, 대시로 뚫는 2D 액션 게임</p>
-    <p class="lede">적을 베면 바로 죽지 않고 그 자리에 묶입니다. 묶인 적은 대시로 뚫고 지나가야 죽습니다. 여럿을 묶어 놨다면 마지막 적을 뚫을 때 다 같이 쓰러집니다.</p>
+    <p class="tagline">베어서 묶고, 2초 안에 대시로 뚫습니다</p>
+    <p class="lede">적을 베면 바로 죽지 않고 그 자리에 묶입니다. 풀려나기 전에 대시로 몸을 뚫고 지나가야 하고, 묶은 적을 모두 뚫으면 한꺼번에 쓰러집니다.</p>
     <div class="cta">
       <a class="btn primary big" id="play-trailer" href="#trailer">
         <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg>
         <span>트레일러 보기 <small>30초</small></span>
       </a>
-      <a class="btn ghost big" id="dl-hero" href="https://github.com/yh-yeop/releases/releases?q=Fracture">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>
-        <span>이전 베타 받기 <small id="dl-hero-meta">Windows 설치 프로그램</small></span>
+      <a class="btn ghost big" href="beta/">
+        <span>이전 베타 <small>새 전투가 들어가기 전 버전</small></span>
       </a>
     </div>
-    <p class="hero-meta">지금 전투를 새로 만들고 있어서, 받을 수 있는 베타에는 이 전투가 아직 안 들어 있습니다.</p>
   </div>
 </header>
 
@@ -66,11 +64,11 @@
           <a href="../../assets/fracture/trailer.mp4">트레일러 영상 받기 (MP4)</a>
         </video>
       </div>
-      <p class="shot-note">소리가 나옵니다. 개발 중인 게임 화면을 그대로 녹화한 거라 나중에 바뀔 수 있습니다.</p>
+      <p class="shot-note">개발 중인 게임 화면을 그대로 녹화한 영상입니다. 소리가 있고, 완성판에서는 화면이 달라질 수 있습니다.</p>
     </section>
 
     <section id="combat" aria-labelledby="combat-h">
-      <h2 id="combat-h">새로 만들고 있는 전투</h2>
+      <h2 id="combat-h">전투</h2>
       <ol class="beats">
         <li>
           <img src="../../assets/fracture/dev_cut.webp" alt="폐허에서 적을 베어 묶은 장면" width="1280" height="720" loading="lazy" decoding="async">
@@ -80,12 +78,12 @@
         <li>
           <img src="../../assets/fracture/dev_chain.webp" alt="묶인 적을 대시로 뚫고 지나가는 장면" width="1280" height="720" loading="lazy" decoding="async">
           <h3>뚫기</h3>
-          <p>묶인 적은 대시로 뚫고 지나가야 죽습니다. 2초 안에 못 뚫으면 풀려나서 다시 움직입니다.</p>
+          <p>묶인 적을 대시로 뚫고 지나갑니다. 2초 안에 못 뚫으면 풀려나서 다시 움직입니다.</p>
         </li>
         <li>
-          <img src="../../assets/fracture/trailer-poster.webp" alt="벤 적 여섯이 묶여 있는 방" width="1600" height="900" loading="lazy" decoding="async">
+          <img src="../../assets/fracture/dev_fall.webp" alt="뚫린 적 셋이 동시에 부서지는 장면" width="1280" height="720" loading="lazy" decoding="async">
           <h3>마지막 적</h3>
-          <p>묶어 둔 적 중 마지막을 뚫으면 나머지도 같이 쓰러집니다.</p>
+          <p>먼저 뚫은 적은 묶인 채로 서 있습니다. 남은 적까지 모두 뚫으면 그때 함께 쓰러집니다.</p>
         </li>
       </ol>
       <div class="boss">
@@ -102,191 +100,37 @@
       <div class="prose">
         <p>전쟁이 끝난 뒤 사람들은 거대한 <b>기계도시</b>를 짓고 모여 삽니다. 자원이 모자라서 도시는 사람을 등급으로 나누고
           <b>화이트리스트</b>라는 목록으로 관리합니다. 목록에서 빠진 사람은 도시에서 지워집니다.</p>
-        <p>주인공 <b>001</b>은 시간 실험에 쓰이던 실험체입니다. 연구소에서 도망쳤다가 목록에서 삭제됐고, 이 모든 걸 되돌리려고
-          연구소로 돌아갑니다. 그런데 장치를 켜자 시간이 무너져 버립니다.</p>
-        <p>001은 잔해 속에서 다친 몸으로 깨어납니다. 무너진 도시를 지나면서 잃어버린 능력을 하나씩 되찾고, 도시가 숨겨 온 것을 알게 됩니다.</p>
+        <p>주인공 <b>001</b>은 시간 실험에 쓰이던 실험체입니다. 연구소에서 도망쳤다가 목록에서 삭제됐습니다. 001은 세상을
+          전쟁이 나기 전으로 되돌리려고 다시 연구소로 향합니다.</p>
       </div>
-    </section>
-
-    <div class="band" id="beta">
-      <p class="band-k">지금 받을 수 있는 버전</p>
-      <h2>공개 베타 <small id="hero-meta">Windows 10/11 64비트 · 무료</small></h2>
-      <p>처음부터 엔딩까지 할 수 있는 예전 버전입니다. 아래 스크린샷, 특징, 조작법은 전부 이 베타 기준이고 새 전투는 안 들어 있습니다.</p>
-    </div>
-
-    <section id="media" aria-labelledby="media-h">
-      <h2 id="media-h">스크린샷 <small>베타</small></h2>
-      <div class="viewer">
-        <button class="shot-main" type="button" id="shot-open" aria-label="크게 보기">
-          <img id="shot-img" src="../../assets/fracture/street_then.webp" alt="" width="1600" height="900">
-        </button>
-        <button class="nav prev" type="button" id="shot-prev" aria-label="이전 스크린샷">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg>
-        </button>
-        <button class="nav next" type="button" id="shot-next" aria-label="다음 스크린샷">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
-        </button>
-      </div>
-      <p class="caption" id="shot-caption" aria-live="polite"></p>
-      <div class="thumbs" id="thumbs" role="group" aria-label="스크린샷 고르기"></div>
-      <p class="shot-note">0.9.2 베타 때의 화면입니다. 0.9.4부터 적과 보스를 플레이어와 같은 그림체로 다시 그려서, 지금 베타와는 적의 모습이 다릅니다.</p>
-    </section>
-
-
-    <section aria-labelledby="feat-h" data-embed>
-      <h2 id="feat-h">특징 <small>베타</small></h2>
-      <ul class="features">
-        <li>
-          <h3>시간 도약</h3>
-          <p>대시를 누르면 몸이 잠깐 사라졌다가 앞쪽에 다시 나타납니다. 지나간 자리에는 금 간 자국이 남습니다.</p>
-        </li>
-        <li>
-          <h3>시간 정지 베기</h3>
-          <p>공중에서 적을 베면 적이 그 자리에 멈춥니다. 멈춘 적은 발판처럼 밟고 올라갈 수 있습니다.</p>
-        </li>
-        <li>
-          <h3>시간 앵커</h3>
-          <p>공중에 박혀 있는 점으로 몸을 끌어당겨 붙습니다. 붙었다가 놓으면 끌려가던 속도 그대로 날아가서, 점프로 못 가는 높이까지 올라갑니다.</p>
-        </li>
-        <li>
-          <h3>탄 반사</h3>
-          <p>총알이 닿기 직전에 베면 쏜 적에게 되돌아갑니다. 적이 조준선을 그리면 곧 쏜다는 뜻입니다.</p>
-        </li>
-        <li>
-          <h3>무너진 시간</h3>
-          <p>과거와 미래의 발판이 박자에 맞춰 번갈아 나타나는 구간이 있습니다. 정지 구역에 들어온 총알은 멈춰서 발판으로 쓸 수 있습니다.</p>
-        </li>
-        <li>
-          <h3>보스와 처형</h3>
-          <p>보스를 때리거나 총알을 되받아치면 경직 게이지가 찹니다. 다 차면 보스 몸에 박힌 앵커로 날아가 크게 벨 수 있습니다.</p>
-        </li>
-      </ul>
-    </section>
-
-    <section aria-labelledby="qol-h">
-      <h2 id="qol-h">편의 기능 <small>베타</small></h2>
-      <ul class="qol">
-        <li><b>자동 저장</b> 각 장의 시작과 보스방에 들어설 때 저장되고, 타이틀의 <b>이어하기</b>로 그 자리부터 다시 시작합니다.</li>
-        <li><b>게임 안 업데이트</b> 새 버전이 나오면 타이틀에 <b>업데이트</b>가 뜹니다. 누르면 받아서 설치하고 다시 켭니다.</li>
-        <li><b>키 바꾸기 · 게임패드</b> 모든 조작 키를 설정에서 바꿀 수 있고, 메뉴까지 게임패드만으로 다룰 수 있습니다.</li>
-        <li><b>화면 흔들림 · 번쩍임</b> 둘 다 0~100%로 줄이거나 끌 수 있습니다.</li>
-        <li><b>화면</b> 전체 화면과 창 모드, 창 크기를 고릅니다. 16:9가 아닌 화면에서는 위아래나 양옆을 비워 16:9로 맞춥니다.</li>
-        <li><b>언어</b> 한국어와 영어.</li>
-      </ul>
-    </section>
-
-    <section aria-labelledby="ctrl-h">
-      <h2 id="ctrl-h">조작 <small>베타</small></h2>
-      <div class="controls">
-        <table>
-          <thead><tr><th scope="col">동작</th><th scope="col">키보드 · 마우스</th><th scope="col">게임패드</th></tr></thead>
-          <tbody>
-            <tr><th scope="row">이동</th><td><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> <span class="or">또는</span> 방향키</td><td>왼쪽 스틱 <span class="or">또는</span> 방향 패드</td></tr>
-            <tr><th scope="row">점프</th><td><kbd>Space</kbd></td><td><kbd>A</kbd></td></tr>
-            <tr><th scope="row">시간 도약 (대시)</th><td><kbd>Shift</kbd></td><td><kbd>X</kbd> <span class="or">또는</span> <kbd>RT</kbd></td></tr>
-            <tr><th scope="row">공격 · 탄 반사</th><td><kbd>마우스 왼쪽</kbd> <span class="or">또는</span> <kbd>J</kbd></td><td><kbd>Y</kbd> <span class="or">또는</span> <kbd>RB</kbd></td></tr>
-            <tr><th scope="row">시간 앵커</th><td><kbd>마우스 오른쪽</kbd> <span class="or">또는</span> <kbd>K</kbd></td><td><kbd>LB</kbd></td></tr>
-            <tr><th scope="row">상호작용</th><td><kbd>E</kbd></td><td><kbd>B</kbd></td></tr>
-            <tr><th scope="row">일시정지</th><td><kbd>Esc</kbd></td><td><kbd>Start</kbd></td></tr>
-          </tbody>
-        </table>
-        <p class="ctrl-note">게임패드 버튼은 Xbox 이름입니다. PlayStation 패드는 같은 자리 버튼(A ×, B ○, X □, Y △)을 쓰세요. 게임 중 되찾는 능력의 키는 처음 얻을 때 안내 카드로 알려 줍니다.</p>
-      </div>
-    </section>
-
-    <section aria-labelledby="notes-h">
-      <h2 id="notes-h">릴리스 노트 <small id="notes-ver"></small></h2>
-      <div class="notes" id="notes">
-        <p class="muted">불러오는 중…</p>
-      </div>
-      <button class="btn more" type="button" id="notes-more" aria-controls="notes" aria-expanded="false" hidden>릴리스 노트 전체 보기</button>
     </section>
   </div>
 
-  <aside class="col-side" aria-label="게임 정보">
+  <aside class="col-side stick" aria-label="게임 정보">
     <div class="panel status">
-      <h2>개발 현황</h2>
+      <h2>게임 정보</h2>
       <dl class="info">
+        <div><dt>장르</dt><dd>2D 액션 플랫포머</dd></div>
         <div><dt>지금</dt><dd>전투를 새로 만드는 중</dd></div>
-        <div><dt>공개한 것</dt><dd>트레일러, 이전 베타</dd></div>
         <div><dt>완성 목표</dt><dd>2027년</dd></div>
-      </dl>
-    </div>
-
-    <div class="panel download" id="download">
-      <h2>이전 베타 받기</h2>
-      <a class="btn primary block" id="dl-side" href="https://github.com/yh-yeop/releases/releases?q=Fracture">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>
-        <span id="dl-side-label">Windows용 받기</span>
-      </a>
-      <ol class="steps">
-        <li>설치 프로그램을 받아 실행합니다. 관리자 권한은 필요 없습니다.</li>
-        <li>시작 메뉴(원하면 바탕화면)의 <b>Fracture</b>로 실행합니다.</li>
-      </ol>
-      <p class="small">한 번 설치하면 다음 버전부터는 게임 안에서 업데이트됩니다. 서명하지 않은 설치 파일이라 SmartScreen 경고가 뜨면 <b>추가 정보 → 실행</b>을 누르세요.</p>
-      <p class="small">설치 없이 쓰는 zip판도 <a id="rel-zip" href="https://github.com/yh-yeop/releases/releases?q=Fracture">릴리스 페이지</a>에 있습니다(게임 안 업데이트는 안 됨).</p>
-      <div class="sha" id="sha" hidden>
-        <span class="small">설치 파일 SHA-256</span>
-        <code id="sha-val"></code>
-        <button class="btn tiny" type="button" id="sha-copy">복사</button>
-      </div>
-      <a class="small link" id="rel-link" href="https://github.com/yh-yeop/releases/releases?q=Fracture">GitHub 릴리스 페이지</a>
-    </div>
-
-    <div class="panel">
-      <dl class="info">
-        <div><dt>장르</dt><dd>2D 액션</dd></div>
-        <div><dt>버전</dt><dd id="info-ver">0.9.5 베타</dd></div>
-        <div><dt>업데이트</dt><dd id="info-date">2026년 11월 9일</dd></div>
-        <div><dt>첫 공개</dt><dd>2026년 11월 2일</dd></div>
         <div><dt>개발</dt><dd><a href="../../">yeop</a></dd></div>
         <div><dt>엔진</dt><dd>Unity 6</dd></div>
-        <div><dt>언어</dt><dd>한국어, 영어</dd></div>
-        <div><dt>가격</dt><dd>무료 (베타)</dd></div>
       </dl>
       <div class="tags" aria-label="태그">
-        <span>액션</span><span>시간 조작</span><span>사이버펑크</span><span>보스전</span><span>싱글 플레이</span>
+        <span>액션</span><span>사이버펑크</span><span>보스전</span><span>싱글 플레이</span>
       </div>
     </div>
 
-    <div class="panel">
-      <h2>시스템 요구 사항</h2>
-      <dl class="info">
-        <div><dt>운영체제</dt><dd>Windows 10 / 11 (64비트)</dd></div>
-        <div><dt>입력</dt><dd>키보드 · 마우스, 게임패드</dd></div>
-        <div><dt>화면</dt><dd>16:9 기준, 다른 비율은 여백으로 맞춤</dd></div>
-        <div><dt>인터넷</dt><dd>필요 없음 (새 버전 확인에만 씀)</dd></div>
-      </dl>
-    </div>
-
-    <div class="panel">
-      <h2>베타 안내</h2>
-      <ul class="small plain">
-        <li>프롤로그부터 엔딩까지 전부 들어 있습니다.</li>
-        <li>보스 난이도와 예고 시간은 계속 다듬는 중입니다.</li>
-        <li>진행은 각 장의 시작과 보스방에서 저장됩니다. 장 중간에 끄면 그 장의 처음(또는 보스전)부터 이어집니다.</li>
-        <li><kbd>F3</kbd>은 개발용 디버그 창입니다. 정상 진행에는 필요 없습니다.</li>
-      </ul>
+    <div class="panel" id="beta">
+      <h2>이전 베타</h2>
+      <p class="small">새 전투를 만들기 전에 공개한 버전입니다. 처음부터 엔딩까지 할 수 있지만, 이 페이지에서 소개하는 전투는 들어 있지 않습니다.</p>
+      <a class="btn block" href="beta/">베타 소개와 받기</a>
     </div>
   </aside>
 </main>
 
-<dialog class="lightbox" id="lightbox" aria-label="스크린샷 크게 보기">
-  <img id="lb-img" alt="">
-  <p id="lb-caption"></p>
-  <button class="lb-close" type="button" id="lb-close" aria-label="닫기">
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
-  </button>
-  <button class="nav prev" type="button" id="lb-prev" aria-label="이전 스크린샷">
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg>
-  </button>
-  <button class="nav next" type="button" id="lb-next" aria-label="다음 스크린샷">
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
-  </button>
-</dialog>
-
 <footer class="wrap foot">
-  <p>Fracture © yeop · 베타 빌드는 <a href="https://github.com/yh-yeop/releases/releases?q=Fracture">yh-yeop/releases</a>에서 배포합니다.</p>
+  <p>Fracture © yeop · <a href="beta/">이전 베타</a></p>
 </footer>
 </body>
 </html>

@@ -139,12 +139,12 @@ export const PROJECTS = [
     repos: [], release: { repo: 'releases', prefix: 'Fracture', pre: true }, closed: true, page: 'p/fracture/', image: 'assets/fracture/card-cut.webp',
     featured: {
       kicker: '개발 중 · 트레일러 공개',
-      tagline: '적을 베어서 묶고, 대시로 뚫고 지나가 쓰러뜨리는 2D 액션 게임입니다.',
+      tagline: '적을 베어서 묶고, 2초 안에 대시로 뚫는 2D 액션 플랫포머입니다.',
       image: 'assets/fracture/hero-cut.webp',
     },
-    desc: '적을 베면 그 자리에 묶이고, 묶인 적을 대시로 뚫고 지나가면 쓰러지는 2D 액션 게임.',
-    points: ['트레일러 공개, 2027년 완성 목표', '지금은 전투를 새로 만드는 중', '처음부터 엔딩까지 되는 예전 베타는 지금 받을 수 있음'],
-    tags: ['Unity 6', '2D 액션', 'Windows', '개발 중'],
+    desc: '연구소에서 도망친 실험체 001이 세상을 전쟁 전으로 되돌리려고 기계도시의 연구소로 돌아가는 이야기.',
+    points: ['한 번에 세 마리까지 묶고, 모두 뚫으면 한꺼번에 쓰러짐', '트레일러 공개, 2027년 완성 목표', '받을 수 있는 베타는 새 전투가 들어가기 전 버전'],
+    tags: ['Unity 6', '2D 액션 플랫포머', 'Windows', '개발 중'],
   },
   // 웹게임 3종 — 소개는 한 페이지(p/webgames/)에 묶고 카드는 각자의 절(#lantern · #orbit · #munch)로 잇는다.
   // desc · points · tags 는 각 저장소 portfolio.json 을 옮긴 것(그쪽을 고치면 여기도). data.js 에 있으면 portfolio.json 자동 카드는 생기지 않는다
