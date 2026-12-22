@@ -235,5 +235,5 @@ p.small { margin: 0 0 10px; }
   .controls td:last-child::before { content: "패드 "; color: var(--muted); font-size: .75rem; }
   .thumb { width: 104px; }
   .nav { width: 38px; height: 38px; }
-  .col-side { display: flex; }
+  .col-side { display: flex; align-items: stretch; }
 }
