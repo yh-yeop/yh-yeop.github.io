@@ -29,6 +29,7 @@
 - 서브페이지가 있는 프로젝트(`page`)는 카드에서 '소개 펼치기'로 서브페이지의 `data-embed` 부분과 대표 이미지(`og:image`)를 보여 준다.
   `page` 에 `#<id>` 가 붙어 있고 그 요소 안에 `data-embed` 가 있으면 그 부분만, 대표 이미지는 그 요소의 `data-embed-image`(없으면 `og:image`) — 여러 프로젝트를 한 페이지에 묶을 때(예: `p/webgames/#lantern`).
 - `release.extra: ['<id>', …]`면 releases 저장소의 다른 앱(같은 앱의 다른 판)도 같은 카드에 받기 단추 · 버전으로 붙고, 그 앱의 자동 카드는 생기지 않는다 (YTDL 카드 + `YTDL-Android`, MP3 Checker + `MP3Checker-Android`).
+- `release.package: '<패키지 이름>'`은 자기 저장소에서 APK 를 내는 앱(ListUp)용. 사이트 화면은 쓰지 않고, yeop hub 휴대폰판이 설치 여부를 확인하고 받는 데 쓴다
 - `release.pre: true`면 프리릴리스(베타)도 최신으로 본다 (Fracture). `.exe` · `.apk` 외에 `*win64.zip` 같은 압축본도 Windows 설치 파일로 친다.
 - `featured`가 있는 프로젝트는 첫 화면 맨 위 배너로 알린다 (한 번에 하나).
 - 프로젝트 목록은 **개발 완료**와 **개발 중**(알파 · 베타 · 기획 단계) 두 묶음으로 나눠 보여 준다. `stage: 'planning' | 'alpha' | 'beta'`가 있으면 개발 중, `beta: true`나 `release.pre`도 베타로 친다. 기획 단계 프로젝트는 설명 없이 이름과 "개발 기획 중" 표시만 둘 수 있다 (`desc` 생략).
