@@ -2,79 +2,93 @@
 <html lang="ko">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>냠냠 원정대: 주소가 바뀌었어요</title>
-<meta name="robots" content="noindex">
-<meta name="referrer" content="origin">
-<link rel="canonical" href="https://munchquest.hoyaj.workers.dev/">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<title>냠냠 원정대</title>
+<meta name="description" content="냠냠 원정대(가칭) — 브라우저에서 같이 사냥하는 도트 MMORPG. 베타 플레이테스트.">
 <meta name="theme-color" content="#2b2a3a">
-<link rel="icon" href="/assets/icons/munch.svg" type="image/svg+xml">
-<style>
-  :root{color-scheme:dark}
-  *{box-sizing:border-box}
-  body{margin:0;min-height:100vh;display:grid;place-items:center;background:#1d1c28;color:#fbf7ef;
-       font:16px/1.65 -apple-system,BlinkMacSystemFont,"Pretendard","Malgun Gothic",sans-serif;padding:24px 16px;word-break:keep-all}
-  main{max-width:420px;width:100%;background:#2b2a3a;border:2px solid #ffe58a;padding:28px 24px;text-align:center}
-  img{width:64px;height:64px}
-  h1{font-size:20px;margin:12px 0 6px;color:#ffe58a}
-  p{margin:8px 0;color:#c9c5dd}
-  .btn{display:block;width:100%;margin-top:12px;padding:12px 18px;border:0;background:#ffe58a;color:#2b2a3a;font:inherit;font-weight:700;text-decoration:none;cursor:pointer}
-  .btn.ghost{background:transparent;color:#c9c5dd;border:2px solid #5a5577;font-weight:400}
-  output{display:block;margin-top:10px;font:700 20px/1.4 ui-monospace,Consolas,monospace;letter-spacing:.08em;color:#a8ecc8;user-select:all}
-  [hidden]{display:none!important}
-</style>
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="냠냠 원정대">
+<script src="/install.js"></script>
+<link rel="stylesheet" href="vendor/galmuri/galmuri.css">
+<link rel="stylesheet" href="style.9cf7be1a6a.css">
 </head>
 <body>
-<main>
-  <img src="/assets/icons/munch.svg" alt="">
-  <h1>냠냠 원정대 주소가 바뀌었어요</h1>
-  <p id="say" role="status">새 주소로 옮겨 가는 중이에요…</p>
-  <a class="btn" id="go" href="https://munchquest.hoyaj.workers.dev/">새 주소로 가기</a>
-  <button class="btn ghost" id="show" type="button" hidden>내 이어하기 코드 보기</button>
-  <output id="code" hidden></output>
-  <p id="app" hidden>홈 화면에 둔 앱은 옛 주소에 묶여 있어요. 새 주소를 연 다음 홈 화면에 다시 추가하고, 이 앱은 지워 주세요. 캐릭터가 안 보이면 설정의 "코드 넣기"에 위의 코드를 넣으면 돼요.</p>
-  <noscript><p>자바스크립트가 꺼져 있어요. 켜야 게임을 할 수 있어요.</p></noscript>
-</main>
-<script>
-/* 옛 주소 → 새 주소. 이 기기의 캐릭터 열쇠를 새 서버에 잠깐 맡기고, 한 번 쓰는 표만 주소 뒤(#m=)에 붙여 넘어간다.
-   열쇠를 주소에 싣지 않으려고 이렇게 한다. 옛 주소의 열쇠는 지우지 않으니 실패하면 다시 하면 된다. */
-(function () {
-  var HOME = 'https://munchquest.hoyaj.workers.dev/';
-  var $ = function (id) { return document.getElementById(id); };
-  var read = function (area, k) { try { return window[area].getItem(k); } catch (e) { return null; } };
-  var KEY = 'munch:key', OK = /^[A-HJKMNP-Z2-9]{12}$/;
-  var tab = read('sessionStorage', KEY), key = tab || read('localStorage', KEY), shared = !!tab;
-  if (!OK.test(key || '')) key = null;
-  var install = /(^|[?&])install(=|&|$)/.test(location.search) ? '?install' : '';
-  var standalone = (window.matchMedia && matchMedia('(display-mode: standalone), (display-mode: fullscreen), (display-mode: minimal-ui)').matches) || navigator.standalone;
-  $('go').href = HOME + install;
-  if (key) {
-    $('show').hidden = false;
-    $('show').onclick = function () { $('code').hidden = !$('code').hidden; $('code').textContent = $('code').hidden ? '' : key.replace(/(.{4})(?=.)/g, '$1-'); };
-  }
-  var busy = false;
-  function go() {
-    if (busy) return;
-    if (!key) { location.replace(HOME + install); return; }
-    busy = true;
-    $('say').textContent = '캐릭터를 챙겨서 새 주소로 가는 중이에요…';
-    var prefs = {};
-    ['munch:name', 'munch:keys', 'munch:calm', 'munch:music', 'munch:sound'].forEach(function (k) { var v = read('localStorage', k); if (v !== null) prefs[k] = v; });
-    var stop = window.AbortController ? new AbortController() : null, timer = setTimeout(function () { if (stop) stop.abort(); }, 8000);
-    fetch(HOME + 'move/put', { method: 'POST', body: JSON.stringify({ key: key, prefs: prefs, shared: shared ? 1 : 0 }), credentials: 'omit', signal: stop ? stop.signal : undefined })
-      .then(function (r) { if (!r.ok) throw 0; return r.json(); })
-      .then(function (d) { clearTimeout(timer); location.replace(HOME + install + '#m=' + d.t); })
-      .catch(function () {
-        clearTimeout(timer); busy = false;
-        $('say').textContent = '새 주소에 연결하지 못했어요. 캐릭터는 이 기기에 그대로 있어요. 잠시 뒤 다시 눌러 주세요.';
-        $('go').textContent = '다시 해 보기';
-      });
-  }
-  $('go').addEventListener('click', function (e) { e.preventDefault(); go(); });
-  // 뒤로 가기로 돌아온 화면(캐시)에서도 단추가 살아 있게
-  addEventListener('pageshow', function (e) { if (e.persisted) { busy = false; $('say').textContent = '새 주소로 가려면 아래를 눌러 주세요.'; } });
-  if (standalone) { $('say').textContent = '게임이 새 주소로 이사했어요.'; $('app').hidden = false; } else go();
-})();
-</script>
+<div class="screen" id="screen">
+  <canvas id="cv" aria-label="게임 화면"></canvas>
+
+  <div class="hud" id="hud" hidden>
+    <div class="bar">
+      <b id="room"></b>
+      <span id="people"></span>
+      <button type="button" id="btnNews" title="B" aria-keyshortcuts="B">소식</button>
+      <button type="button" id="copy">초대 링크 복사</button>
+      <button type="button" id="snd" title="M" aria-keyshortcuts="M">소리 켬</button>
+      <button type="button" id="btnLeave" title="Esc" aria-keyshortcuts="Escape">나가기</button>
+    </div>
+    <p class="net" id="net"></p>
+    <pre class="dbg" id="dbg" hidden></pre>
+    <p class="keys" id="keys">이동 WASD · 공격 J/Space (자동 조준) · 구르기 K/Shift · 소리 M · 나가기 Esc</p>
+    <div class="potbox" id="potBox" hidden role="group" aria-label="큰 냄비">
+      <button type="button" id="potEat" aria-keyshortcuts="1"></button>
+      <button type="button" id="potLeave" aria-keyshortcuts="2"></button>
+    </div>
+    <div class="board" id="board" hidden role="dialog" aria-labelledby="boardTitle">
+      <h2 id="boardTitle"></h2>
+      <ul id="boardList"></ul>
+      <p class="tip" id="boardTip"></p>
+      <p class="boss" id="boardBoss"></p>
+      <button type="button" id="boardClose">좋아요</button>
+    </div>
+    <div class="again" id="again" hidden role="status" aria-live="polite">
+      <p id="againMsg"></p>
+      <div class="row"><button type="button" id="againNow">지금 다시</button><button type="button" id="againLeave" class="ghost">나가기</button></div>
+    </div>
+    <div class="pad">
+      <button type="button" id="tRoll" class="roll" aria-label="구르기 (누르는 동안 무적)">구르기</button>
+      <button type="button" id="tAtk" class="atk">공격</button>
+    </div>
+  </div>
+
+  <div class="title" id="title">
+    <div class="box">
+      <h1>냠냠 원정대</h1>
+      <p class="sub" id="sub">베타 플레이테스트 · 레벨은 접속 중에만 남아요</p>
+      <p class="mode" id="mode"></p>
+      <label class="field">이름 <input id="name" maxlength="12" placeholder="손님" autocomplete="off"></label>
+      <button type="button" id="btnWorld" class="go" hidden>들어가기</button>
+      <label class="check" id="sharedRow" hidden><input type="checkbox" id="shared"> 같이 쓰는 PC예요 (탭을 닫으면 지우기)</label>
+      <button type="button" id="btnHost">방 만들기</button>
+      <form id="joinForm" class="join">
+        <input id="code" maxlength="4" placeholder="코드" autocomplete="off" aria-label="방 코드">
+        <button type="submit">참가</button>
+      </form>
+      <button type="button" id="btnSolo" class="ghost">혼자 연습 (봇 3명)</button>
+      <button type="button" id="btnSet" class="ghost">설정</button>
+      <p class="msg" id="msg" hidden role="status" aria-live="polite"></p>
+    </div>
+    <div class="box" id="settings" hidden role="dialog" aria-labelledby="setTitle">
+      <h1 id="setTitle">설정</h1>
+      <p class="sub">바꿀 동작을 누르고 새 키를 누르세요. 방향키 · Space · Shift 는 늘 돼요.</p>
+      <div class="keylist" id="keyList"></div>
+      <p class="sub" id="setStatus" role="status" aria-live="polite"></p>
+      <label class="check"><input type="checkbox" id="calm"> 움직임 줄이기 (화면 흔들림 · 깜빡임 끄기)</label>
+      <div class="code" id="codeRow" hidden>
+        <p>이어하기 코드: 다른 기기에서 이 코드를 넣으면 내 캐릭터가 이어져요. 아는 사람은 누구나 들어올 수 있으니 남에게 보여 주지 마세요.</p>
+        <div class="row"><button type="button" id="keyShow" class="ghost">내 코드 보기</button><button type="button" id="keyPut" class="ghost">코드 넣기</button></div>
+        <form class="join" id="keyForm" hidden><input id="keyIn" maxlength="20" placeholder="ABCD-EFGH-JKMN" autocomplete="off" aria-label="이어하기 코드"><button type="submit">확인</button></form>
+      </div>
+      <div class="row">
+        <button type="button" id="keysReset" class="ghost">기본 키로</button>
+        <button type="button" id="setClose">닫기</button>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="stick" id="stick" hidden><i></i></div>
+<p class="rotate">폰을 가로로 돌리면 더 크게 보여요</p>
+<script type="module" src="app.5d19767770.js"></script>
 </body>
 </html>
