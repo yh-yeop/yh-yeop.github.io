@@ -164,7 +164,7 @@ export const PROJECTS = [
   },
   {
     id: 'munch', cat: 'game', title: '냠냠 원정대', icon: 'assets/icons/munch.svg', stage: 'beta',
-    repos: ['MunchQuest'], live: `${PAGES}/MunchQuest/`, page: 'p/webgames/#munch', image: 'assets/munch/card.webp',
+    repos: [], closed: true, live: 'https://munchquest.hoyaj.workers.dev/', page: 'p/webgames/#munch', image: 'assets/munch/card.webp',
     desc: '브라우저에서 여럿이 함께 사냥하는 도트 MMORPG. 짧게 접속해도 성장할 수 있는 구조.',
     points: ['포털로 이어진 공유 필드, 피해를 준 플레이어 모두에게 개인 드롭', '실시간 멀티플레이 (서버 판정)', '도트 그래픽, WebAudio 효과음'],
     tags: ['JavaScript', 'Cloudflare Workers', '멀티플레이', '도트'],
@@ -221,4 +221,4 @@ export const PROJECTS = [
 ];
 
 // 목록에 카드로 띄우지 않는 공개 저장소. 버린 저장소는 여기 넣지 말고 보관(archive) + 비공개로 돌린다.
-export const HIDE = new Set([`${USER}.github.io`, 'releases']);
+export const HIDE = new Set([`${USER}.github.io`, 'releases', 'MunchQuest']);

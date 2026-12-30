@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>냠냠 원정대: 주소가 바뀌었어요</title>
+<meta name="robots" content="noindex">
+<meta name="referrer" content="origin">
+<link rel="canonical" href="https://munchquest.hoyaj.workers.dev/">
+<meta name="theme-color" content="#2b2a3a">
+<link rel="icon" href="/assets/icons/munch.svg" type="image/svg+xml">
+<style>
+  :root{color-scheme:dark}
+  *{box-sizing:border-box}
+  body{margin:0;min-height:100vh;display:grid;place-items:center;background:#1d1c28;color:#fbf7ef;
+       font:16px/1.65 -apple-system,BlinkMacSystemFont,"Pretendard","Malgun Gothic",sans-serif;padding:24px 16px;word-break:keep-all}
+  main{max-width:420px;width:100%;background:#2b2a3a;border:2px solid #ffe58a;padding:28px 24px;text-align:center}
+  img{width:64px;height:64px}
+  h1{font-size:20px;margin:12px 0 6px;color:#ffe58a}
+  p{margin:8px 0;color:#c9c5dd}
+  .btn{display:block;width:100%;margin-top:12px;padding:12px 18px;border:0;background:#ffe58a;color:#2b2a3a;font:inherit;font-weight:700;text-decoration:none;cursor:pointer}
+  .btn.ghost{background:transparent;color:#c9c5dd;border:2px solid #5a5577;font-weight:400}
+  output{display:block;margin-top:10px;font:700 20px/1.4 ui-monospace,Consolas,monospace;letter-spacing:.08em;color:#a8ecc8;user-select:all}
+  [hidden]{display:none!important}
+</style>
+</head>
+<body>
+<main>
+  <img src="/assets/icons/munch.svg" alt="">
+  <h1>냠냠 원정대 주소가 바뀌었어요</h1>
+  <p id="say" role="status">새 주소로 옮겨 가는 중이에요…</p>
+  <a class="btn" id="go" href="https://munchquest.hoyaj.workers.dev/">새 주소로 가기</a>
+  <button class="btn ghost" id="show" type="button" hidden>내 이어하기 코드 보기</button>
+  <output id="code" hidden></output>
+  <p id="app" hidden>홈 화면에 둔 앱은 옛 주소에 묶여 있어요. 새 주소를 연 다음 홈 화면에 다시 추가하고, 이 앱은 지워 주세요. 캐릭터가 안 보이면 설정의 "코드 넣기"에 위의 코드를 넣으면 돼요.</p>
+  <noscript><p>자바스크립트가 꺼져 있어요. 켜야 게임을 할 수 있어요.</p></noscript>
+</main>
+<script>
+/* 옛 주소 → 새 주소. 이 기기의 캐릭터 열쇠를 새 서버에 잠깐 맡기고, 한 번 쓰는 표만 주소 뒤(#m=)에 붙여 넘어간다.
+   열쇠를 주소에 싣지 않으려고 이렇게 한다. 옛 주소의 열쇠는 지우지 않으니 실패하면 다시 하면 된다. */
+(function () {
+  var HOME = 'https://munchquest.hoyaj.workers.dev/';
+  var $ = function (id) { return document.getElementById(id); };
+  var read = function (area, k) { try { return window[area].getItem(k); } catch (e) { return null; } };
+  var KEY = 'munch:key', OK = /^[A-HJKMNP-Z2-9]{12}$/;
+  var tab = read('sessionStorage', KEY), key = tab || read('localStorage', KEY), shared = !!tab;
+  if (!OK.test(key || '')) key = null;
+  var install = /(^|[?&])install(=|&|$)/.test(location.search) ? '?install' : '';
+  var standalone = (window.matchMedia && matchMedia('(display-mode: standalone), (display-mode: fullscreen), (display-mode: minimal-ui)').matches) || navigator.standalone;
+  $('go').href = HOME + install;
+  if (key) {
+    $('show').hidden = false;
+    $('show').onclick = function () { $('code').hidden = !$('code').hidden; $('code').textContent = $('code').hidden ? '' : key.replace(/(.{4})(?=.)/g, '$1-'); };
+  }
+  var busy = false;
+  function go() {
+    if (busy) return;
+    if (!key) { location.replace(HOME + install); return; }
+    busy = true;
+    $('say').textContent = '캐릭터를 챙겨서 새 주소로 가는 중이에요…';
+    var prefs = {};
+    ['munch:name', 'munch:keys', 'munch:calm', 'munch:music', 'munch:sound'].forEach(function (k) { var v = read('localStorage', k); if (v !== null) prefs[k] = v; });
+    var stop = window.AbortController ? new AbortController() : null, timer = setTimeout(function () { if (stop) stop.abort(); }, 8000);
+    fetch(HOME + 'move/put', { method: 'POST', body: JSON.stringify({ key: key, prefs: prefs, shared: shared ? 1 : 0 }), credentials: 'omit', signal: stop ? stop.signal : undefined })
+      .then(function (r) { if (!r.ok) throw 0; return r.json(); })
+      .then(function (d) { clearTimeout(timer); location.replace(HOME + install + '#m=' + d.t); })
+      .catch(function () {
+        clearTimeout(timer); busy = false;
+        $('say').textContent = '새 주소에 연결하지 못했어요. 캐릭터는 이 기기에 그대로 있어요. 잠시 뒤 다시 눌러 주세요.';
+        $('go').textContent = '다시 해 보기';
+      });
+  }
+  $('go').addEventListener('click', function (e) { e.preventDefault(); go(); });
+  // 뒤로 가기로 돌아온 화면(캐시)에서도 단추가 살아 있게
+  addEventListener('pageshow', function (e) { if (e.persisted) { busy = false; $('say').textContent = '새 주소로 가려면 아래를 눌러 주세요.'; } });
+  if (standalone) { $('say').textContent = '게임이 새 주소로 이사했어요.'; $('app').hidden = false; } else go();
+})();
+</script>
+</body>
+</html>
