@@ -74,7 +74,7 @@ const stageOf = p => (STAGES[p.stage] ? p.stage : isBeta(p) ? 'beta' : null);
 const STAGE_FILTERS = { all: '모든 단계', done: '개발 완료', dev: '개발 중' };
 const stageMatch = (p, f) => f === 'all' || (f === 'dev') === Boolean(stageOf(p));
 const stageBadge = p => { const s = stageOf(p); return s ? ` <span class="beta stage-${s}">${STAGES[s]}</span>` : ''; };
-const installable = p => p.live && p.pwa !== false && (p.live.startsWith(PAGES + '/') || p.live.endsWith('.workers.dev/'));
+const installable = p => p.live && p.pwa !== false && p.live.startsWith(PAGES + '/');
 function installUrl(live) {
   const u = new URL(live);
   u.search += (u.search ? '&' : '?') + 'install';
